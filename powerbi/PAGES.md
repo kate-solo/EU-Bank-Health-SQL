@@ -7,7 +7,7 @@ An examiner should be able to read all three pages in five minutes. Banks are li
 - Bar chart: [Stage 2 Change (points)] by Portfolio, customer lending only. Commercial property moved most.
 - Slicer: Quarter (single select).
 
-**Page 2. Where is it getting worse?** Message: *behind the average, small companies in France and consumer credit in France and Germany got worse on both signs.*
+**Page 2. Where is it getting worse?** Message: *behind the average, small company loans in France got worse every quarter; consumer credit in France and Germany needs a second look.*
 - Scatter: horizontal [Stage 2 Change (points)], vertical [Non-Performing Change (points)], size [Loans], one dot per Country and Portfolio ("of which" only). Page filter: Is In Every Quarter = TRUE.
 - Matrix: Country by Portfolio, value [Stage 2 Change (points)], marked by [Worse on Both Signs]. Hide cells with fewer than 3 banks or 5 billion euro.
 

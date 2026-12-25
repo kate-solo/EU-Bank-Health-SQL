@@ -2,21 +2,24 @@
 
 **Business question:** where is credit quality getting worse in European banks?
 
-## Answer: not on average, but in 3 places the average hides
+## Answer: not on average, but in small company loans in France
 
-From September 2024 to June 2025, commercial property moved most among loans to companies and households: its share of loans with an early warning sign ("stage 2") fell by **1.47 percentage points**, from 17.6% to 16.1%. Europe as a whole also looks healthy. But I looked at 49 combinations of country and portfolio, and in 3 of them both the early warnings and the non-performing loans went up, whichever single bank is left out:
+From September 2024 to June 2025, commercial property moved most among loans to companies and households: its share of loans with an early warning sign ("stage 2") fell by **1.47 percentage points**, from 17.6% to 16.1%. Europe as a whole also looks healthy. But I looked at 49 combinations of country and portfolio, and in 3 of them both the early warnings and the non-performing loans went up, whichever single bank is left out. The 3 are not equally strong:
 
-| Banks from, portfolio | Loans, bn EUR | Stage 2 share | Non-performing |
-|---|---|---|---|
-| France, small and medium companies | 899 | 14.8% → 15.7% | 4.71% → 4.95% |
-| France, consumer credit | 360 | 7.5% → 8.1% | 5.52% → 5.69% |
-| Germany, consumer credit | 107 | 32.1% → 35.1% | 3.45% → 3.85% |
+| Banks from, portfolio | Loans, bn EUR | Stage 2 share | Non-performing | How solid |
+|---|---|---|---|---|
+| France, small and medium companies | 899 | 14.8% → 15.7% | 4.71% → 4.95% | **a trend:** up in every quarter |
+| France, consumer credit | 360 | 7.5% → 8.1% | 5.52% → 5.69% | weaker: small changes, stage 2 flat since March |
+| Germany, consumer credit | 107 | 32.1% → 35.1% | 3.45% → 3.85% | one jump in stage 2, late 2024 |
 
 ![Change in stage 2 share and in non-performing share by country and portfolio](docs/worse_or_better.png)
 
 ## What I would recommend
 
-1. **Review these 3 portfolios first.** They are the only ones that got worse on both signs without depending on one bank. Small companies in Germany and Austria also got worse, but there one bank decides the result.
+1. **Start with small company loans in France.** Stage 2 rose every quarter (14.8%, 15.2%, 15.4%, 15.7%), and the result is the same from whichever quarter I start.
+   - *Consumer credit in France* is second: worse when I start in September or December, no longer when I start in March.
+   - *Consumer credit in Germany* needs a question before an alarm. Stage 2 jumped from 32.1% to 35.4% in one quarter and was no higher in June, while non-performing loans still rose a little. One bank holds 51% of these loans, so a change of method is possible.
+   - *Small companies in Germany and Austria* also got worse, but there the result depends on one bank.
 2. **Never read a falling stage 2 share alone.** In German commercial property it fell from 33.3% to 32.0%, which looks good. In the same months non-performing loans rose from 5.5% to 6.4%. A loan also leaves the warning list when it goes bad, so read both numbers together.
 3. **Leave one bank out before you call something a trend.** In commercial property one bank explains more than a third of the fall: 1.52 points for the banks named in every quarter, 0.92 without it.
 
@@ -64,6 +67,8 @@ Power BI report: in progress. Model, measures and expected values are in [`power
 | Non-performing ratio of five portfolios against the same dashboard | 10 values, largest gap 0.18 points (the EBA leaves out loans at fair value) |
 | Core capital ratio per bank against the ratio each bank reported | 469 of 469 match |
 | Main portfolios add up to the EBA's own total, for every bank and quarter | yes |
+| Country results against the country table of the same dashboard (June 2024, March and June 2025) | same direction: non-performing small company loans in France 4.6% → 4.8% → 5.0%, commercial property in Germany 5.3% → 5.8% → 6.2% |
+| Every "worse" result measured again from each possible first quarter | only French and German small companies stay worse from all three ([`start_quarter_check.sql`](models/analysis/start_quarter_check.sql)) |
 | 1% of rows repeated, and two codes swapped, on purpose | the tests fail, as they should (`scripts/negative_control.sh`) |
 
 ## Limits
@@ -73,6 +78,7 @@ Power BI report: in progress. Model, measures and expected values are in [`power
 - Loans to central banks moved even more (2.15 points down), but that comes from very few banks and says nothing about customers.
 - Stage 2 depends on each bank's own model. A jump can be a new method and not new risk.
 - "Worse" means at least 0.1 points up on both signs, at least 3 banks and 5 billion euro of loans. I set these limits after a first look at the data. With 0.2 points, French consumer credit drops out.
+- The 49 combinations use four portfolios: small companies, commercial property, mortgages and consumer credit. With all companies and all households added there are 76. Then companies in Austria and Ireland are also worse on both signs, but each depends on one bank.
 - With 49 combinations, a few would move up by chance. 20 of them got better on both signs, 5 got worse.
 
 This describes published figures. It is not a rating of any bank and not investment advice.

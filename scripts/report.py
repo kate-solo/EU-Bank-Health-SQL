@@ -37,6 +37,8 @@ published = rows("""select e.metric, coalesce(p.portfolio, 'All loans') as portf
                     left join dim_portfolio as p on p.portfolio_id = e.portfolio_id
                     left join portfolio_by_period as b on b.portfolio_id = e.portfolio_id and b.period = e.period and b.bank_group = 'everybody'
                     order by all""")
+starts = rows("from start_quarter_check order by country, portfolio, period")
+save("start_quarter.json", starts)
 save("europe.json", europe)
 save("portfolio_change.json", {"by_bank_group": change, "without_one_bank": one_out})
 save("country_portfolio.json", cells)
@@ -61,11 +63,25 @@ assert {(r["country"], r["portfolio"]) for r in worse} - {(r["country"], r["port
 assert {(r["country"], r["portfolio"]) for r in strict} == {(r["country"], r["portfolio"]) for r in (sme, cards)}
 assert all(round(r["our_percent"], 1) == r["published_percent"] for r in headline)
 
+path = {}
+for r in starts:
+    path.setdefault((r["country"], r["portfolio"]), []).append(r)
+sme_path, cards_path, fr_path = (path[r["country"], r["portfolio"]] for r in (sme, cards, fr_cards))
+steady = {k for k, v in path.items() if all(r["is_worse_from_here"] for r in v[:-1]) and v[0]["portfolio_level"] == "Of which"}
+assert steady == {("France", "Small and medium companies"), ("Germany", "Small and medium companies")}
+assert all(a["stage_2_share"] < b["stage_2_share"] and a["npl_ratio"] < b["npl_ratio"] for a, b in zip(sme_path, sme_path[1:]))
+assert [r["is_worse_from_here"] for r in fr_path] == [True, True, False, False] and [r["is_worse_from_here"] for r in cards_path] == [True, False, False, False]
+assert {k for k, v in path.items() if v[0]["portfolio_level"] == "Main"} == {("Austria", "Companies"), ("Ireland", "Companies")}
+# Printed in the country table of the EBA Risk Dashboard Q2 2025, page "Loans: NPL and coverage ratios".
+EBA_COUNTRY = {"eba_fr_sme": "4.6% → 4.8% → 5.0%", "eba_de_cre": "5.3% → 5.8% → 6.2%"}
+
 p = lambda x, d=1: f"{100 * x:.{d}f}%"
 pts = lambda x, d=2: f"{abs(x):.{d}f}"
 signed = lambda x: f"{x:+.2f}".replace("-", "−")
 bn = lambda x: f"{x / 1000:,.0f}"
-values = {
+values = EBA_COUNTRY | {
+    "sme_path": ", ".join(p(r["stage_2_share"]) for r in sme_path), "cards_s2_dec": p(cards_path[1]["stage_2_share"]),
+    "cards_top": f"{100 * cards_path[-1]['largest_bank_share']:.0f}%", "all_cells": str(len(cells)),
     "cre_points": pts(top["stage_2_change_points"]), "cre_first": p(top["stage_2_first"]), "cre_last": p(top["stage_2_last"]),
     "cre_same": pts(same["Commercial property"]["stage_2_change_points"]), "cre_one_out": pts(spread["Europe", 312]["stage_2_highest"]),
     "cb_points": pts(everybody["Central banks (loans)"]["stage_2_change_points"]),

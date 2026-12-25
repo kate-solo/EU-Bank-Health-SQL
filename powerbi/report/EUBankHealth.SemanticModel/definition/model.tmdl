@@ -1,0 +1,14 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+
+	annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Bank
+ref table Period
+ref table Portfolio
+ref table Credit
+ref table Capital
+ref table 'Key Measures'

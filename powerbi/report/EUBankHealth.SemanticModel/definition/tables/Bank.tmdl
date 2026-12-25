@@ -1,0 +1,58 @@
+/// One row per bank, plus one anonymous group.
+table Bank
+
+	column 'Bank Key'
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Bank Key
+
+	column LEI
+		dataType: string
+		summarizeBy: none
+		sourceColumn: LEI
+
+	column Bank
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Bank
+
+	column Country
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Country
+
+	column 'Is Anonymous Group'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: Is Anonymous Group
+
+	column 'Is In Every Quarter'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: Is In Every Quarter
+
+	column 'Bank Short'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Bank Short
+
+	hierarchy 'Country and Bank'
+
+		level Country
+			column: Country
+
+		level Bank
+			column: Bank
+
+	partition Bank = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Bank.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Bank Key", Int64.Type}, {"LEI", type text}, {"Bank", type text}, {"Country", type text}, {"Is Anonymous Group", type logical}, {"Is In Every Quarter", type logical}}),
+				    Added1 = Table.AddColumn(Typed, "Bank Short", each Record.FieldOrDefault([#"BAWAG Group AG" = "BAWAG Group", #"Raiffeisen Bank International AG" = "Raiffeisen Bank Intl", #"Raiffeisen-Holding Niederösterreich-Wien" = "Raiffeisen NÖ-Wien", #"Raiffeisenbankengruppe OÖ Verbund eGen" = "Raiffeisen OÖ", #"VOLKSBANK WIEN AG VB" = "Volksbank Wien", #"Investeringsmaatschappij Argenta" = "Argenta", #"THE BANK OF NEW YORK MELLON" = "BNY Mellon", #"Bank of Cyprus Holdings Public Limited Company" = "Bank of Cyprus", #"Danske Bank A/S" = "Danske Bank", #"Jyske Bank A/S" = "Jyske Bank", #"Nykredit Realkredit A/S" = "Nykredit Realkredit", #"Kuntarahoitus Oyj" = "Kuntarahoitus", #"Nordea Bank Abp" = "Nordea Bank", #"BofA Securities Europe SA" = "BofA Securities Europe", #"Confédération Nationale du Crédit Mutuel" = "Crédit Mutuel", #"SFIL S.A." = "SFIL", #"Société générale S.A." = "Société générale", #"ATLANTIC LUX HOLDCO S.A R.L." = "Atlantic Lux HoldCo", #"COMMERZBANK Aktiengesellschaft" = "Commerzbank", #"Citigroup Global Markets Europe AG" = "Citigroup Europe", #"DEUTSCHE APOTHEKER- UND ÄRZTEBANK EG" = "Apobank", #"DEUTSCHE BANK AKTIENGESELLSCHAFT" = "Deutsche Bank", #"DZ BANK AG Deutsche Zentral-Genossenschaftsbank, Frankfurt am Main" = "DZ Bank", #"DekaBank Deutsche Girozentrale" = "DekaBank", #"Deutsche Pfandbriefbank AG" = "Deutsche Pfandbriefbank", #"Erwerbsgesellschaft der S-Finanzgruppe mbH & Co. KG" = "S-Finanzgruppe", #"Goldman Sachs Bank Europe SE" = "Goldman Sachs Europe", #"HASPA Finanzholding" = "Haspa", #"Hamburg Commercial Bank AG" = "Hamburg Commercial Bank", #"J.P. Morgan SE" = "J.P. Morgan", #"Landesbank Baden-Württemberg" = "LBBW", #"Landesbank Hessen-Thüringen Girozentrale" = "Helaba", #"Morgan Stanley Europe Holding SE" = "Morgan Stanley Europe", #"Münchener Hypothekenbank eG" = "Münchener Hyp", #"Norddeutsche Landesbank - Girozentrale -" = "NordLB", #"State Street Europe Holdings Germany S.a.r.l. & Co. KG" = "State Street Europe", #"UBS Europe SE" = "UBS Europe", #"Volkswagen Financial Services AG" = "VW Financial Services", #"Wüstenrot Bausparkasse Aktiengesellschaft" = "Wüstenrot", #"Alpha Bank S.A." = "Alpha Bank", #"Eurobank Ergasias Services and Holdings S.A." = "Eurobank", #"National Bank of Greece, S.A." = "National Bank of Greece", #"Piraeus Financial Holdings" = "Piraeus", #"MBH bankcsoport" = "MBH", #"OTP-csoport" = "OTP", #"AIB Group plc" = "AIB Group", #"Bank of America Europe Designated Activity Company" = "Bank of America Europe", #"Bank of Ireland Group plc" = "Bank of Ireland Group", #"Barclays Bank Ireland plc" = "Barclays Bank Ireland", #"Citibank Europe plc" = "Citibank Europe", #"BANCA MEDIOLANUM S.P.A." = "Mediolanum", #"BANCA POPOLARE DI SONDRIO SOCIETA' PER AZIONI" = "Popolare di Sondrio", #"BANCO BPM SOCIETA' PER AZIONI" = "Banco BPM", #"BPER Banca S.p.A." = "BPER Banca", #"Banca Monte dei Paschi di Siena S.p.A." = "Monte dei Paschi", #"CASSA CENTRALE BANCA" = "Cassa Centrale", #"CREDITO EMILIANO HOLDING SOCIETA' PER AZIONI" = "Credito Emiliano", #"FINECOBANK S.P.A." = "FinecoBank", #"ICCREA BANCA S.P.A." = "Iccrea", #"Intesa Sanpaolo S.p.A." = "Intesa Sanpaolo", #"Mediobanca - Banca di Credito Finanziario S.p.A." = "Mediobanca", #"UNICREDIT, SOCIETA' PER AZIONI" = "UniCredit", #"Akciju sabiedrība ""Citadele banka""" = "Citadele", #"LGT Group Foundation" = "LGT", #"Liechtensteinische Landesbank AG" = "Liecht. Landesbank", #"Akcinė bendrovė Šiaulių bankas" = "Šiaulių bankas", #"Revolut Holdings Europe UAB" = "Revolut", #"Banque Internationale à Luxembourg" = "BIL", #"Banque et Caisse d´Epargne de l´Etat, Luxembourg" = "Spuerkeess", #"Bank of Valletta Plc" = "Bank of Valletta", #"ABN AMRO Bank N.V." = "ABN AMRO Bank", #"BNG Bank N.V." = "BNG Bank", #"Coöperatieve Rabobank U.A.2" = "Rabobank", #"ING Groep N.V." = "ING Groep", #"Nederlandse Waterschapsbank N.V." = "NWB Bank", #"RBS Holdings N.V." = "RBS Holdings", #"de Volksbank N.V." = "de Volksbank", #"DNB BANK ASA" = "DNB", #"Bank Polska Kasa Opieki S.A." = "Pekao", #"Powszechna Kasa Oszczednosci Bank Polski S.A." = "PKO Bank Polski", #"Banco Comercial Português, SA" = "Millennium BCP", #"Caixa Geral de Depósitos, S.A." = "Caixa Geral", #"LSF NANI INVESTMENTS S.A R.L." = "LSF Nani", #"CEC BANK SA" = "CEC Bank", #"AIKGROUP (CY) LIMITED" = "AIK Group", #"Nova Ljubljanska Banka d.d., Ljubljana" = "NLB", #"Abanca Corporacion Bancaria, S.A." = "Abanca", #"Banco Bilbao Vizcaya Argentaria, S.A." = "BBVA", #"Banco Santander, S.A." = "Banco Santander", #"Banco de Crédito Social Cooperativo" = "Crédito Social Coop.", #"Banco de Sabadell, S.A." = "Banco de Sabadell", #"Bankinter, S.A." = "Bankinter", #"CaixaBank, S.A." = "CaixaBank", #"Ibercaja Banco, S.A." = "Ibercaja Banco", #"Kutxabank, S.A." = "Kutxabank", #"Unicaja Banco, S.A." = "Unicaja Banco", #"Kommuninvest - Grupp" = "Kommuninvest", #"Länsförsäkringar Bank AB - gruppen" = "Länsförsäkringar", #"SBAB Bank AB - Grupp" = "SBAB Bank", #"Skandinaviska Enskilda Banken - gruppen" = "SEB", #"Svenska Handelsbanken - gruppen" = "Handelsbanken", #"Swedbank - Grupp" = "Swedbank", #"All other banks (group)" = "All other banks"], [Bank], [Bank]), type text)
+				in
+				    Added1

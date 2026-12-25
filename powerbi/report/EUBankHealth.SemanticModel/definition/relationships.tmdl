@@ -1,0 +1,19 @@
+relationship 'Credit to Bank'
+	fromColumn: Credit.'Bank Key'
+	toColumn: Bank.'Bank Key'
+
+relationship 'Capital to Bank'
+	fromColumn: Capital.'Bank Key'
+	toColumn: Bank.'Bank Key'
+
+relationship 'Credit to Period'
+	fromColumn: Credit.'Period End'
+	toColumn: Period.'Period End'
+
+relationship 'Capital to Period'
+	fromColumn: Capital.'Period End'
+	toColumn: Period.'Period End'
+
+relationship 'Credit to Portfolio'
+	fromColumn: Credit.'Portfolio Key'
+	toColumn: Portfolio.'Portfolio Key'

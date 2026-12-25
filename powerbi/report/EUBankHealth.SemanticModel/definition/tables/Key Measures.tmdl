@@ -1,0 +1,156 @@
+/// Holds the measures only; a measure may not share its name with a column of its own table.
+table 'Key Measures'
+
+	/// Helper: TRUE when portfolios are picked. "Of which" portfolios are part of a main one, so without a choice only the main ones are added up.
+	measure 'Selected Amount Rule' = ISFILTERED ( Portfolio[Portfolio] ) || ISFILTERED ( Portfolio[Portfolio Short] ) || ISFILTERED ( Portfolio[Portfolio Level] )
+		displayFolder: Helpers
+
+	/// Loans to customers, banks and governments, without cash at central banks, in million euro.
+	measure Loans =
+			IF (
+			    [Selected Amount Rule],
+			    CALCULATE ( SUM ( Credit[Gross Loans] ), KEEPFILTERS ( Portfolio[Is Cash] = FALSE () ) ),
+			    CALCULATE ( SUM ( Credit[Gross Loans] ), Portfolio[Portfolio Level] = "Main", Portfolio[Is Cash] = FALSE () )
+			)
+		formatString: €#,0,.0"bn"
+
+	/// Loans with a significant increase in risk, in million euro.
+	measure 'Stage 2 Loans' =
+			IF (
+			    [Selected Amount Rule],
+			    CALCULATE ( SUM ( Credit[Stage 2 Loans] ), KEEPFILTERS ( Portfolio[Is Cash] = FALSE () ) ),
+			    CALCULATE ( SUM ( Credit[Stage 2 Loans] ), Portfolio[Portfolio Level] = "Main", Portfolio[Is Cash] = FALSE () )
+			)
+		formatString: €#,0,.0"bn"
+		displayFolder: Helpers
+
+	/// Share of loans with a significant increase in risk since they were given: the early warning.
+	measure 'Stage 2 Share' = DIVIDE ( [Stage 2 Loans], [Loans] )
+		formatString: 0.0%
+
+	/// Bad loans, in million euro.
+	measure 'Non-Performing Loans' =
+			IF (
+			    [Selected Amount Rule],
+			    SUM ( Credit[Non-Performing Loans] ),
+			    CALCULATE ( SUM ( Credit[Non-Performing Loans] ), Portfolio[Portfolio Level] = "Main" )
+			)
+		formatString: €#,0,.0"bn"
+		displayFolder: Helpers
+
+	/// Loans plus cash at central banks, the denominator the EBA uses, in million euro.
+	measure 'Loans and Cash' =
+			IF (
+			    [Selected Amount Rule],
+			    SUM ( Credit[Gross Loans] ),
+			    CALCULATE ( SUM ( Credit[Gross Loans] ), Portfolio[Portfolio Level] = "Main" )
+			)
+		formatString: €#,0,.0"bn"
+		displayFolder: Helpers
+
+	/// Share of loans that are bad; cash at central banks counts in the denominator, like at the EBA.
+	measure 'Non-Performing Ratio' = DIVIDE ( [Non-Performing Loans], [Loans and Cash] )
+		formatString: 0.00%
+
+	/// Provisions held against non-performing loans.
+	measure 'Coverage Ratio' =
+			DIVIDE (
+			    IF (
+			        [Selected Amount Rule],
+			        SUM ( Credit[Provisions on Non-Performing] ),
+			        CALCULATE ( SUM ( Credit[Provisions on Non-Performing] ), Portfolio[Portfolio Level] = "Main" )
+			    ),
+			    [Non-Performing Loans]
+			)
+		formatString: 0.0%
+
+	/// Core capital divided by risk exposure.
+	measure 'CET1 Ratio' = DIVIDE ( SUM ( Capital[CET1 Capital] ), SUM ( Capital[Risk Exposure] ) )
+		formatString: 0.0%
+
+	/// Stage 2 Share now minus September 2024, in percentage points.
+	measure 'Stage 2 Change (points)' = 100 * ( [Stage 2 Share] - CALCULATE ( [Stage 2 Share], REMOVEFILTERS ( Period ), Period[Quarter Number] = 1 ) )
+		formatString: +0.0;-0.0;0.0
+
+	/// Non-Performing Ratio now minus September 2024, in percentage points.
+	measure 'Non-Performing Change (points)' = 100 * ( [Non-Performing Ratio] - CALCULATE ( [Non-Performing Ratio], REMOVEFILTERS ( Period ), Period[Quarter Number] = 1 ) )
+		formatString: +0.0;-0.0;0.0
+
+	/// 1 when both changes are at least 0.1 points.
+	measure 'Worse on Both Signs' = IF ( [Stage 2 Change (points)] >= 0.1 && [Non-Performing Change (points)] >= 0.1, 1, 0 )
+		formatString: 0
+
+	/// Banks that hold loans in this selection, in any quarter.
+	measure 'Banks with Loans' =
+			CALCULATE (
+			    COUNTROWS ( FILTER ( VALUES ( Bank[Bank Key] ), CALCULATE ( SUM ( Credit[Gross Loans] ) ) > 0 ) ),
+			    REMOVEFILTERS ( Period )
+			)
+		formatString: 0
+		displayFolder: Display
+
+	/// TRUE when a cell has at least 3 banks and 5 billion euro of loans.
+	measure 'Large Enough' = [Banks with Loans] >= 3 && [Loans] >= 5000
+		displayFolder: Display
+
+	/// Stage 2 Change, blank for cells that are too small.
+	measure 'Stage 2 Change, Large Cells' = IF ( [Large Enough], [Stage 2 Change (points)] )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Display
+
+	/// Non-Performing Change, blank for cells that are too small.
+	measure 'Non-Performing Change, Large Cells' = IF ( [Large Enough], [Non-Performing Change (points)] )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Display
+
+	/// Stage 2 Change, Large Cells, rounded to one decimal so that a tiny fall does not read as -0.0.
+	measure 'Stage 2 Change, Cell' = IF ( [Large Enough], ROUND ( [Stage 2 Change (points)], 1 ) + 0 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Display
+
+	/// Stage 2 Change rounded to one decimal so that a tiny fall does not read as -0.0.
+	measure 'Stage 2 Change, Shown' = VAR v = [Stage 2 Change (points)] RETURN IF ( NOT ISBLANK ( v ), ROUND ( v, 1 ) + 0 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Display
+
+	/// Upper end of the small trend axis, with room for the labels.
+	measure 'Trend Top' = VAR t = ADDCOLUMNS ( ALL ( Period ), "v", [Stage 2 Share] ) VAR lo = MINX ( t, [v] ) VAR hi = MAXX ( t, [v] ) RETURN hi + 0.35 * ( hi - lo ) + 0.001
+		formatString: 0.0%
+		displayFolder: Display
+
+	/// Colour of a cell or dot: copper when worse on both signs, else green.
+	measure 'Sign Colour' = IF ( [Large Enough] && [Worse on Both Signs] = 1, "#c4572e", "#1f8a6b" )
+		displayFolder: Display
+
+	/// Background of a matrix cell: copper when worse on both signs, else none.
+	measure 'Cell Colour' = IF ( [Large Enough] && [Worse on Both Signs] = 1, "#f0c3ae", "#ffffff" )
+		displayFolder: Display
+
+	/// Subtitle of the country matrix.
+	measure 'Cell Note' =
+			IF (
+			    MAX ( Period[Quarter Number] ) = 1,
+			    "Sep 2024 is the starting point, so every change is 0",
+			    "Stage 2 change in points. Cells need 3 banks and €5bn"
+			)
+		displayFolder: Display
+
+	/// Subtitle: what the change is measured against.
+	measure 'Change Note' =
+			IF (
+			    MAX ( Period[Quarter Number] ) = 1,
+			    "Sep 2024 is the starting point, so every change is 0",
+			    "Percentage points against Sep 2024"
+			)
+		displayFolder: Display
+
+	column Key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Key
+
+	partition 'Key Measures' = m
+		mode: import
+		source = #table(type table [Key = Int64.Type], {})

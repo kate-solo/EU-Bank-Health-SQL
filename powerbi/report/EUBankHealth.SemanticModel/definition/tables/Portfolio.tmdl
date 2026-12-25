@@ -1,0 +1,59 @@
+/// One row per portfolio: a main portfolio or an "of which" part of one.
+table Portfolio
+
+	column 'Portfolio Key'
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Portfolio Key
+
+	column Portfolio
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Portfolio
+		sortByColumn: 'Sort Order'
+
+	column 'Portfolio Level'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Portfolio Level
+
+	column 'Main Portfolio'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Main Portfolio
+
+	column 'Is Customer Lending'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: Is Customer Lending
+
+	column 'Is Cash'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: Is Cash
+
+	column 'Sort Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Sort Order
+
+	column 'Portfolio Short'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Portfolio Short
+		sortByColumn: 'Sort Order'
+
+	partition Portfolio = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Portfolio.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Portfolio Key", Int64.Type}, {"Portfolio", type text}, {"Portfolio Level", type text}, {"Main Portfolio", type text}, {"Is Customer Lending", type logical}, {"Is Cash", type logical}, {"Sort Order", Int64.Type}}),
+				    Added1 = Table.AddColumn(Typed, "Portfolio Short", each Record.FieldOrDefault([#"Small and medium companies" = "Small companies", #"Other financial companies" = "Other financial", #"Residential mortgages" = "Mortgages", #"Central banks (loans)" = "Central banks", #"Cash at central banks and demand deposits" = "Cash"], [Portfolio], [Portfolio]), type text)
+				in
+				    Added1

@@ -1,0 +1,60 @@
+/// One row per bank, quarter and portfolio; amounts in million euro.
+table Credit
+
+	column 'Bank Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Bank Key
+
+	column 'Period End'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Period End
+
+	column 'Portfolio Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Portfolio Key
+
+	column 'Gross Loans'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Gross Loans
+
+	column 'Stage 2 Loans'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Stage 2 Loans
+
+	column 'Non-Performing Loans'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Non-Performing Loans
+
+	column 'Provisions on Non-Performing'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Provisions on Non-Performing
+
+	column 'Country and Portfolio' = RELATED ( Bank[Country] ) & ", " & RELATED ( Portfolio[Portfolio Short] )
+		dataType: string
+		summarizeBy: none
+
+	partition Credit = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Credit.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Bank Key", Int64.Type}, {"Period End", type date}, {"Portfolio Key", Int64.Type}, {"Gross Loans", type number}, {"Stage 2 Loans", type number}, {"Non-Performing Loans", type number}, {"Provisions on Non-Performing", type number}})
+				in
+				    Typed

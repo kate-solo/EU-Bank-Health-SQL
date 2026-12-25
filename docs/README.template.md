@@ -57,7 +57,13 @@ fct_capital     bank × quarter: core capital, risk exposure
 
 Queries worth opening: [`stg_credit_amount.sql`](models/staging/stg_credit_amount.sql) (decoding), [`country_portfolio_change.sql`](models/analysis/country_portfolio_change.sql) (the answer), [`without_one_bank.sql`](models/analysis/without_one_bank.sql) (is it a trend or one bank?).
 
-Power BI report: in progress. Model, measures and expected values are in [`powerbi/`](powerbi/MODEL.md).
+## Power BI report
+
+[![First page of the Power BI report for four quarters; in June 2025 1.84% of loans are non-performing and 8.9% carry an early warning sign](docs/powerbi-demo.gif)](docs/powerbi-1.png)
+
+Open `powerbi/report/EUBankHealth.pbix` in Power BI Desktop: the data is inside. To use the project version, open `powerbi/report/EUBankHealth.pbip`, set the `DataFolder` parameter to your local `powerbi/data/` folder and refresh.
+
+More pages: [getting worse](docs/powerbi-2.png), [drill down](docs/powerbi-3.png). Model, measures and checks: [`powerbi/`](powerbi/MODEL.md), [notes](powerbi/REPORT_NOTES.md).
 
 ## How it was checked
 

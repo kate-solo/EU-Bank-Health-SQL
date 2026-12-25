@@ -1,0 +1,37 @@
+/// One row per bank and quarter; amounts in million euro.
+table Capital
+
+	column 'Bank Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Bank Key
+
+	column 'Period End'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Period End
+
+	column 'CET1 Capital'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: CET1 Capital
+
+	column 'Risk Exposure'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Risk Exposure
+
+	partition Capital = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Capital.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Bank Key", Int64.Type}, {"Period End", type date}, {"CET1 Capital", type number}, {"Risk Exposure", type number}})
+				in
+				    Typed

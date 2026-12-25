@@ -1,0 +1,32 @@
+/// One row per quarter end; four dates only, so no time intelligence.
+table Period
+
+	column 'Period End'
+		dataType: dateTime
+		isKey
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Period End
+
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Quarter
+		sortByColumn: 'Quarter Number'
+
+	column 'Quarter Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Quarter Number
+
+	partition Period = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Period.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Period End", type date}, {"Quarter", type text}, {"Quarter Number", Int64.Type}})
+				in
+				    Typed

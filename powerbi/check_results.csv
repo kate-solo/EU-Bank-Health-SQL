@@ -1,0 +1,85 @@
+context,measure,expected_sql,actual_dax,abs_difference,tolerance,result
+Jun 2025 | total,Loans,17377445.853550825,17377445.853550844,1.862645149230957e-08,0.01,match
+Jun 2025 | total,Stage 2 Share,0.0885710541615405,0.0885710541615403,1.942890293094024e-16,1e-06,match
+Jun 2025 | total,Non-Performing Ratio,0.018373103633749145,0.018373103633749135,1.0408340855860843e-17,1e-06,match
+Jun 2025 | total,Coverage Ratio,0.41665388253377983,0.4166538825337804,5.551115123125783e-16,1e-06,match
+Jun 2025 | total,CET1 Ratio,0.16330990631757508,0.16330990631757514,5.551115123125783e-17,1e-06,match
+Jun 2025 | total,Stage 2 Change (points),-0.16525236919484182,-0.16525236919485847,1.6653345369377348e-14,1e-06,match
+Jun 2025 | total,Non-Performing Change (points),-0.0473397133925902,-0.04733971339259124,1.0408340855860843e-15,1e-06,match
+Jun 2025 | Portfolio = Commercial property,Loans,1476006.9014534117,1476006.9014534124,6.984919309616089e-10,0.01,match
+Jun 2025 | Portfolio = Commercial property,Stage 2 Share,0.16121082758727917,0.1612108275872791,8.326672684688674e-17,1e-06,match
+Jun 2025 | Portfolio = Commercial property,Non-Performing Ratio,0.04115736443840931,0.0411573644384093,1.3877787807814457e-17,1e-06,match
+Jun 2025 | Portfolio = Commercial property,Coverage Ratio,0.32287427326419565,0.32287427326419565,0.0,1e-06,match
+Jun 2025 | Portfolio = Commercial property,CET1 Ratio,0.16330990631757508,0.16330990631757514,5.551115123125783e-17,1e-06,match
+Jun 2025 | Portfolio = Commercial property,Stage 2 Change (points),-1.4650974010739088,-1.4650974010739088,0.0,1e-06,match
+Jun 2025 | Portfolio = Commercial property,Non-Performing Change (points),-0.0871876717878993,-0.08718767178789999,6.938893903907228e-16,1e-06,match
+Jun 2025 | Country = France and Portfolio = Small and medium companies,Loans,898850.5999922999,898850.5999922999,0.0,0.01,match
+Jun 2025 | Country = France and Portfolio = Small and medium companies,Stage 2 Share,0.15675044229534585,0.15675044229534588,2.7755575615628914e-17,1e-06,match
+Jun 2025 | Country = France and Portfolio = Small and medium companies,Non-Performing Ratio,0.04950756426301681,0.0495075642630168,6.938893903907228e-18,1e-06,match
+Jun 2025 | Country = France and Portfolio = Small and medium companies,Coverage Ratio,0.425541076647452,0.42554107664745205,5.551115123125783e-17,1e-06,match
+Jun 2025 | Country = France and Portfolio = Small and medium companies,CET1 Ratio,0.15999098291389735,0.15999098291389735,0.0,1e-06,match
+Jun 2025 | Country = France and Portfolio = Small and medium companies,Stage 2 Change (points),0.8866903675109089,0.8866903675109172,8.326672684688674e-15,1e-06,match
+Jun 2025 | Country = France and Portfolio = Small and medium companies,Non-Performing Change (points),0.23651033763493895,0.23651033763493895,0.0,1e-06,match
+Jun 2025 | Country = Germany and Portfolio = Consumer credit,Loans,106779.3990983001,106779.39909830011,1.4551915228366852e-11,0.01,match
+Jun 2025 | Country = Germany and Portfolio = Consumer credit,Stage 2 Share,0.3505118247333316,0.35051182473333153,5.551115123125783e-17,1e-06,match
+Jun 2025 | Country = Germany and Portfolio = Consumer credit,Non-Performing Ratio,0.03847109368148886,0.038471093681488856,6.938893903907228e-18,1e-06,match
+Jun 2025 | Country = Germany and Portfolio = Consumer credit,Coverage Ratio,0.6284239021371489,0.6284239021371489,0.0,1e-06,match
+Jun 2025 | Country = Germany and Portfolio = Consumer credit,CET1 Ratio,0.17301509844402146,0.1730150984440215,2.7755575615628914e-17,1e-06,match
+Jun 2025 | Country = Germany and Portfolio = Consumer credit,Stage 2 Change (points),2.904736847227257,2.9047368472272517,5.329070518200751e-15,1e-06,match
+Jun 2025 | Country = Germany and Portfolio = Consumer credit,Non-Performing Change (points),0.39437965883623166,0.39437965883623166,0.0,1e-06,match
+Jun 2025 | Country = Spain,Loans,2443314.8290150003,2443314.8290150003,0.0,0.01,match
+Jun 2025 | Country = Spain,Stage 2 Share,0.0600503337247577,0.06005033372475767,3.469446951953614e-17,1e-06,match
+Jun 2025 | Country = Spain,Non-Performing Ratio,0.025594577112794305,0.025594577112794305,0.0,1e-06,match
+Jun 2025 | Country = Spain,Coverage Ratio,0.45465036109302015,0.4546503610930199,2.7755575615628914e-16,1e-06,match
+Jun 2025 | Country = Spain,CET1 Ratio,0.1318200444099273,0.13182004440992734,2.7755575615628914e-17,1e-06,match
+Jun 2025 | Country = Spain,Stage 2 Change (points),-0.7788089032864244,-0.7788089032864278,3.4416913763379853e-15,1e-06,match
+Jun 2025 | Country = Spain,Non-Performing Change (points),-0.2185527644784059,-0.21855276447840488,1.0269562977782698e-15,1e-06,match
+Jun 2025 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Loans,4231674.001662829,4231674.001662828,9.313225746154785e-10,0.01,match
+Jun 2025 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Stage 2 Share,0.06998942763572465,0.06998942763572463,1.3877787807814457e-17,1e-06,match
+Jun 2025 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Non-Performing Ratio,0.013932947417680495,0.013932947417680497,1.734723475976807e-18,1e-06,match
+Jun 2025 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Coverage Ratio,0.24147076291811798,0.24147076291811806,8.326672684688674e-17,1e-06,match
+Jun 2025 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,CET1 Ratio,0.15849067864817884,0.15849067864817892,8.326672684688674e-17,1e-06,match
+Jun 2025 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Stage 2 Change (points),-0.2592388350082159,-0.2592388350082145,1.3877787807814457e-15,1e-06,match
+Jun 2025 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Non-Performing Change (points),-0.10971170887845855,-0.10971170887845802,5.273559366969494e-16,1e-06,match
+Dec 2024 | total,Loans,16986641.330225714,16986641.330225673,4.0978193283081055e-08,0.01,match
+Dec 2024 | total,Stage 2 Share,0.09157113313499955,0.09157113313499973,1.8041124150158794e-16,1e-06,match
+Dec 2024 | total,Non-Performing Ratio,0.01882444654893142,0.018824446548931426,6.938893903907228e-18,1e-06,match
+Dec 2024 | total,Coverage Ratio,0.4119226131345459,0.4119226131345464,4.996003610813204e-16,1e-06,match
+Dec 2024 | total,CET1 Ratio,0.16233097513045974,0.16233097513045955,1.942890293094024e-16,1e-06,match
+Dec 2024 | total,Stage 2 Change (points),0.13475552815106345,0.13475552815108427,2.0816681711721685e-14,1e-06,match
+Dec 2024 | total,Non-Performing Change (points),-0.0022054218743627896,-0.0022054218743620957,6.938893903907228e-16,1e-06,match
+Dec 2024 | Portfolio = Commercial property,Loans,1465448.989137944,1465448.9891379443,2.3283064365386963e-10,0.01,match
+Dec 2024 | Portfolio = Commercial property,Stage 2 Share,0.1690323886568396,0.1690323886568396,0.0,1e-06,match
+Dec 2024 | Portfolio = Commercial property,Non-Performing Ratio,0.04221319479113743,0.04221319479113743,0.0,1e-06,match
+Dec 2024 | Portfolio = Commercial property,Coverage Ratio,0.31326883899396013,0.31326883899395996,1.6653345369377348e-16,1e-06,match
+Dec 2024 | Portfolio = Commercial property,CET1 Ratio,0.16233097513045974,0.16233097513045955,1.942890293094024e-16,1e-06,match
+Dec 2024 | Portfolio = Commercial property,Stage 2 Change (points),-0.682941294117867,-0.6829412941178586,8.326672684688674e-15,1e-06,match
+Dec 2024 | Portfolio = Commercial property,Non-Performing Change (points),0.018395363484912525,0.01839536348491322,6.938893903907228e-16,1e-06,match
+Dec 2024 | Country = France and Portfolio = Small and medium companies,Loans,898183.9457724801,898183.9457724801,0.0,0.01,match
+Dec 2024 | Country = France and Portfolio = Small and medium companies,Stage 2 Share,0.1518707594551502,0.1518707594551502,0.0,1e-06,match
+Dec 2024 | Country = France and Portfolio = Small and medium companies,Non-Performing Ratio,0.04720679376810025,0.047206793768100254,6.938893903907228e-18,1e-06,match
+Dec 2024 | Country = France and Portfolio = Small and medium companies,Coverage Ratio,0.4256632714330503,0.42566327143305027,5.551115123125783e-17,1e-06,match
+Dec 2024 | Country = France and Portfolio = Small and medium companies,CET1 Ratio,0.16091611997023608,0.16091611997023605,2.7755575615628914e-17,1e-06,match
+Dec 2024 | Country = France and Portfolio = Small and medium companies,Stage 2 Change (points),0.39872208349134297,0.3987220834913485,5.551115123125783e-15,1e-06,match
+Dec 2024 | Country = France and Portfolio = Small and medium companies,Non-Performing Change (points),0.006433288143282978,0.006433288143284366,1.3877787807814457e-15,1e-06,match
+Dec 2024 | Country = Germany and Portfolio = Consumer credit,Loans,104666.99434676129,104666.9943467613,1.4551915228366852e-11,0.01,match
+Dec 2024 | Country = Germany and Portfolio = Consumer credit,Stage 2 Share,0.35420234537358847,0.3542023453735884,5.551115123125783e-17,1e-06,match
+Dec 2024 | Country = Germany and Portfolio = Consumer credit,Non-Performing Ratio,0.03704421417523532,0.03704421417523532,0.0,1e-06,match
+Dec 2024 | Country = Germany and Portfolio = Consumer credit,Coverage Ratio,0.6239842759321202,0.6239842759321204,1.1102230246251565e-16,1e-06,match
+Dec 2024 | Country = Germany and Portfolio = Consumer credit,CET1 Ratio,0.17183802882833202,0.171838028828332,2.7755575615628914e-17,1e-06,match
+Dec 2024 | Country = Germany and Portfolio = Consumer credit,Stage 2 Change (points),3.273788911252945,3.2737889112529395,5.329070518200751e-15,1e-06,match
+Dec 2024 | Country = Germany and Portfolio = Consumer credit,Non-Performing Change (points),0.25169170821087716,0.25169170821087783,6.661338147750939e-16,1e-06,match
+Dec 2024 | Country = Spain,Loans,2441923.4521959997,2441923.452196,4.656612873077393e-10,0.01,match
+Dec 2024 | Country = Spain,Stage 2 Share,0.06550525867309662,0.06550525867309659,2.7755575615628914e-17,1e-06,match
+Dec 2024 | Country = Spain,Non-Performing Ratio,0.02681525414027125,0.026815254140271253,3.469446951953614e-18,1e-06,match
+Dec 2024 | Country = Spain,Coverage Ratio,0.44181631012834993,0.4418163101283498,1.1102230246251565e-16,1e-06,match
+Dec 2024 | Country = Spain,CET1 Ratio,0.1288393163577926,0.12883931635779264,2.7755575615628914e-17,1e-06,match
+Dec 2024 | Country = Spain,Stage 2 Change (points),-0.233316408452533,-0.23331640845253576,2.7755575615628914e-15,1e-06,match
+Dec 2024 | Country = Spain,Non-Performing Change (points),-0.09648506173071149,-0.0964850617307101,1.3877787807814457e-15,1e-06,match
+Dec 2024 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Loans,4195435.160250518,4195435.160250517,9.313225746154785e-10,0.01,match
+Dec 2024 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Stage 2 Share,0.07145594873511336,0.07145594873511339,2.7755575615628914e-17,1e-06,match
+Dec 2024 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Non-Performing Ratio,0.014636838547428983,0.014636838547428987,3.469446951953614e-18,1e-06,match
+Dec 2024 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Coverage Ratio,0.24704239222373367,0.24704239222373367,0.0,1e-06,match
+Dec 2024 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,CET1 Ratio,0.1578660663633915,0.15786606636339137,1.3877787807814457e-16,1e-06,match
+Dec 2024 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Stage 2 Change (points),-0.11258672506934408,-0.11258672506933853,5.551115123125783e-15,1e-06,match
+Dec 2024 | Is In Every Quarter = TRUE and Portfolio = Residential mortgages,Non-Performing Change (points),-0.03932259590360976,-0.039322595903609064,6.938893903907228e-16,1e-06,match

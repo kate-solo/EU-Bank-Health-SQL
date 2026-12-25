@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "EUBankHealth"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2ce77f8c-52db-4044-a941-6e2136238803"
+  }
+}

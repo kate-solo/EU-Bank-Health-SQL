@@ -11,3 +11,5 @@ INTERVIEW.md
 .user.yml
 dbt_internal_packages/
 __pycache__/
+# Power BI local state
+**/.pbi/

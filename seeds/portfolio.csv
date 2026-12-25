@@ -1,0 +1,12 @@
+portfolio_id,portfolio,portfolio_level,main_portfolio,is_customer_lending,sort_order
+301,Companies,Main,Companies,true,1
+311,Small and medium companies,Of which,Companies,true,2
+312,Commercial property,Of which,Companies,true,3
+401,Households,Main,Households,true,4
+431,Residential mortgages,Of which,Households,true,5
+432,Consumer credit,Of which,Households,true,6
+102,Governments,Main,Governments,false,7
+201,Banks,Main,Banks,false,8
+202,Other financial companies,Main,Other financial companies,false,9
+101,Central banks (loans),Main,Central banks (loans),false,10
+900,Cash at central banks and demand deposits,Main,Cash at central banks and demand deposits,false,11

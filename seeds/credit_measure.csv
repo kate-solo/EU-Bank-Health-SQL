@@ -1,0 +1,16 @@
+item,perf_status,measure
+2520603,0,gross_loans
+2520603,1,performing
+2520603,2,non_performing
+2520603,12,stage_2
+2520613,2,provisions_on_npl
+2520605,0,gross_loans
+2520605,1,performing
+2520605,2,non_performing
+2520605,12,stage_2
+2520615,2,provisions_on_npl
+2520608,0,gross_loans
+2520608,1,performing
+2520608,2,non_performing
+2520608,12,stage_2
+2520618,2,provisions_on_npl

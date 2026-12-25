@@ -1,0 +1,73 @@
+version: 2
+
+models:
+  - name: dim_bank
+    description: One row per bank and one row for the EBA's anonymous group of other banks.
+    columns:
+      - name: bank_id
+        data_tests: [unique, not_null]
+      - name: country
+        data_tests: [not_null]
+  - name: dim_portfolio
+    columns:
+      - name: portfolio_id
+        data_tests: [unique, not_null]
+      - name: portfolio_level
+        data_tests:
+          - accepted_values:
+              arguments: {values: ["Main", "Of which"]}
+  - name: dim_period
+    columns:
+      - name: period
+        data_tests: [unique, not_null]
+  - name: fct_credit
+    description: One row per bank, quarter and portfolio, in million euro.
+    columns:
+      - name: bank_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_bank'), field: bank_id}
+      - name: portfolio_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_portfolio'), field: portfolio_id}
+      - name: period
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_period'), field: period}
+  - name: fct_capital
+    columns:
+      - name: bank_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_bank'), field: bank_id}
+
+unit_tests:
+  - name: falling_stage_2_with_rising_npl_is_not_called_good_or_worse
+    description: Loans that move from stage 2 to non-performing lower the stage 2 share. The cell must not count as worse on one sign only.
+    model: country_portfolio_change
+    overrides:
+      vars: {min_banks: 1, min_loans_bn: 0}
+    given:
+      - input: ref('dim_bank')
+        rows:
+          - {bank_id: A, country: X, is_in_every_period: true}
+          - {bank_id: B, country: X, is_in_every_period: true}
+      - input: ref('dim_portfolio')
+        rows:
+          - {portfolio_id: 312, portfolio: Commercial property, portfolio_level: Of which, is_customer_lending: true}
+          - {portfolio_id: 311, portfolio: Small and medium companies, portfolio_level: Of which, is_customer_lending: true}
+      - input: ref('fct_credit')
+        rows:
+          - {bank_id: A, period: 202409, portfolio_id: 312, gross_loans: 100, stage_2: 30, non_performing: 5}
+          - {bank_id: A, period: 202506, portfolio_id: 312, gross_loans: 100, stage_2: 25, non_performing: 10}
+          - {bank_id: B, period: 202409, portfolio_id: 311, gross_loans: 100, stage_2: 10, non_performing: 5}
+          - {bank_id: B, period: 202506, portfolio_id: 311, gross_loans: 100, stage_2: 12, non_performing: 6}
+      - input: ref('without_one_bank')
+        rows:
+          - {area: X, portfolio_id: 312, stage_2_change_points: -5, npl_change_points: 5}
+          - {area: X, portfolio_id: 311, stage_2_change_points: 2, npl_change_points: 1}
+    expect:
+      rows:
+        - {portfolio_id: 312, is_worse: false}
+        - {portfolio_id: 311, is_worse: true}

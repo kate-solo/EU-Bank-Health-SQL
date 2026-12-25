@@ -1,0 +1,2749 @@
+{
+  "by_bank_group": [
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 101,
+      "gross_loans": 214562.6517068844,
+      "stage_2_first": 0.0403728963,
+      "stage_2_last": 0.0188983295,
+      "npl_first": 9.2363e-05,
+      "npl_last": 0.0001412086,
+      "coverage_last": 0.8616484707,
+      "portfolio": "Central banks (loans)",
+      "is_customer_lending": false,
+      "stage_2_change_points": -2.147456676,
+      "npl_change_points": 0.0048845583,
+      "change_rank": 1
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 102,
+      "gross_loans": 911714.5891176036,
+      "stage_2_first": 0.026180471,
+      "stage_2_last": 0.0296469407,
+      "npl_first": 0.0048404276,
+      "npl_last": 0.0044677051,
+      "coverage_last": 0.2360801251,
+      "portfolio": "Governments",
+      "is_customer_lending": false,
+      "stage_2_change_points": 0.3466469723,
+      "npl_change_points": -0.0372722557,
+      "change_rank": 3
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 201,
+      "gross_loans": 1157122.4022678249,
+      "stage_2_first": 0.0105393193,
+      "stage_2_last": 0.0094614456,
+      "npl_first": 0.0010875405,
+      "npl_last": 0.0008923611,
+      "coverage_last": 0.639075176,
+      "portfolio": "Banks",
+      "is_customer_lending": false,
+      "stage_2_change_points": -0.1077873738,
+      "npl_change_points": -0.0195179407,
+      "change_rank": 5
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 202,
+      "gross_loans": 1472827.8050474823,
+      "stage_2_first": 0.044771149,
+      "stage_2_last": 0.0384762034,
+      "npl_first": 0.0054280286,
+      "npl_last": 0.0054227837,
+      "coverage_last": 0.4744411294,
+      "portfolio": "Other financial companies",
+      "is_customer_lending": false,
+      "stage_2_change_points": -0.629494551,
+      "npl_change_points": -0.0005244828,
+      "change_rank": 2
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 301,
+      "gross_loans": 6440825.14301909,
+      "stage_2_first": 0.1318789853,
+      "stage_2_last": 0.1272590874,
+      "npl_first": 0.0343127657,
+      "npl_last": 0.0329934479,
+      "coverage_last": 0.4221436163,
+      "portfolio": "Companies",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.4619897848,
+      "npl_change_points": -0.1319317768,
+      "change_rank": 2
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 311,
+      "gross_loans": 2586703.4485571794,
+      "stage_2_first": 0.1452822937,
+      "stage_2_last": 0.1443241831,
+      "npl_first": 0.0451268201,
+      "npl_last": 0.044591612,
+      "coverage_last": 0.428882064,
+      "portfolio": "Small and medium companies",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.0958110596,
+      "npl_change_points": -0.0535208064,
+      "change_rank": 6
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 312,
+      "gross_loans": 1476006.9014534121,
+      "stage_2_first": 0.1758618016,
+      "stage_2_last": 0.1612108276,
+      "npl_first": 0.0420292412,
+      "npl_last": 0.0411573644,
+      "coverage_last": 0.3228742733,
+      "portfolio": "Commercial property",
+      "is_customer_lending": true,
+      "stage_2_change_points": -1.4650974011,
+      "npl_change_points": -0.0871876718,
+      "change_rank": 1
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 401,
+      "gross_loans": 7180393.262391956,
+      "stage_2_first": 0.0842045413,
+      "stage_2_last": 0.0864554138,
+      "npl_first": 0.0213631145,
+      "npl_last": 0.0204381277,
+      "coverage_last": 0.4087787988,
+      "portfolio": "Households",
+      "is_customer_lending": true,
+      "stage_2_change_points": 0.2250872565,
+      "npl_change_points": -0.0924986829,
+      "change_rank": 5
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 431,
+      "gross_loans": 4587532.805639576,
+      "stage_2_first": 0.0725971118,
+      "stage_2_last": 0.0752026946,
+      "npl_first": 0.0144594491,
+      "npl_last": 0.0134589667,
+      "coverage_last": 0.2364908017,
+      "portfolio": "Residential mortgages",
+      "is_customer_lending": true,
+      "stage_2_change_points": 0.2605582811,
+      "npl_change_points": -0.1000482376,
+      "change_rank": 4
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 432,
+      "gross_loans": 1083667.027273885,
+      "stage_2_first": 0.114662456,
+      "stage_2_last": 0.1109113546,
+      "npl_first": 0.0534220012,
+      "npl_last": 0.0530632887,
+      "coverage_last": 0.5625861652,
+      "portfolio": "Consumer credit",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.3751101386,
+      "npl_change_points": -0.0358712464,
+      "change_rank": 3
+    },
+    {
+      "bank_group": "everybody",
+      "portfolio_id": 900,
+      "gross_loans": 2901125.80642887,
+      "stage_2_first": 0.002993914,
+      "stage_2_last": 0.0058079601,
+      "npl_first": 6.39835e-05,
+      "npl_last": 6.84246e-05,
+      "coverage_last": 0.5171202489,
+      "portfolio": "Cash at central banks and demand deposits",
+      "is_customer_lending": false,
+      "stage_2_change_points": 0.2814046092,
+      "npl_change_points": 0.0004441021,
+      "change_rank": 4
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 101,
+      "gross_loans": 198483.4870695304,
+      "stage_2_first": 0.0468467982,
+      "stage_2_last": 0.0204292847,
+      "npl_first": 0.0001071737,
+      "npl_last": 0.0001526479,
+      "coverage_last": 0.8616484707,
+      "portfolio": "Central banks (loans)",
+      "is_customer_lending": false,
+      "stage_2_change_points": -2.641751349,
+      "npl_change_points": 0.0045474247,
+      "change_rank": 1
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 102,
+      "gross_loans": 902211.4589062991,
+      "stage_2_first": 0.0269980999,
+      "stage_2_last": 0.0292397806,
+      "npl_first": 0.0047281966,
+      "npl_last": 0.0044309105,
+      "coverage_last": 0.2394911682,
+      "portfolio": "Governments",
+      "is_customer_lending": false,
+      "stage_2_change_points": 0.2241680687,
+      "npl_change_points": -0.0297286117,
+      "change_rank": 4
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 201,
+      "gross_loans": 1110888.3674387406,
+      "stage_2_first": 0.0113947156,
+      "stage_2_last": 0.0098460626,
+      "npl_first": 0.0011780953,
+      "npl_last": 0.0009294861,
+      "coverage_last": 0.6390730085,
+      "portfolio": "Banks",
+      "is_customer_lending": false,
+      "stage_2_change_points": -0.154865306,
+      "npl_change_points": -0.0248609283,
+      "change_rank": 5
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 202,
+      "gross_loans": 1455139.0531492755,
+      "stage_2_first": 0.0456038265,
+      "stage_2_last": 0.0385685001,
+      "npl_first": 0.0054874197,
+      "npl_last": 0.0053638505,
+      "coverage_last": 0.4786553005,
+      "portfolio": "Other financial companies",
+      "is_customer_lending": false,
+      "stage_2_change_points": -0.7035326396,
+      "npl_change_points": -0.012356925,
+      "change_rank": 2
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 301,
+      "gross_loans": 6311761.07946746,
+      "stage_2_first": 0.1321366023,
+      "stage_2_last": 0.1261860662,
+      "npl_first": 0.0346393273,
+      "npl_last": 0.0329863614,
+      "coverage_last": 0.4228841189,
+      "portfolio": "Companies",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.5950536022,
+      "npl_change_points": -0.1652965905,
+      "change_rank": 2
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 311,
+      "gross_loans": 2523922.333552253,
+      "stage_2_first": 0.1424923756,
+      "stage_2_last": 0.1415486973,
+      "npl_first": 0.0454567073,
+      "npl_last": 0.0444485305,
+      "coverage_last": 0.4300185631,
+      "portfolio": "Small and medium companies",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.0943678215,
+      "npl_change_points": -0.1008176831,
+      "change_rank": 6
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 312,
+      "gross_loans": 1427515.6329973843,
+      "stage_2_first": 0.1792795317,
+      "stage_2_last": 0.1601396653,
+      "npl_first": 0.0422215508,
+      "npl_last": 0.0413422496,
+      "coverage_last": 0.3232589943,
+      "portfolio": "Commercial property",
+      "is_customer_lending": true,
+      "stage_2_change_points": -1.9139866446,
+      "npl_change_points": -0.0879301236,
+      "change_rank": 1
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 401,
+      "gross_loans": 7030908.231607962,
+      "stage_2_first": 0.084399512,
+      "stage_2_last": 0.0863482051,
+      "npl_first": 0.0219925969,
+      "npl_last": 0.0204740991,
+      "coverage_last": 0.4081736658,
+      "portfolio": "Households",
+      "is_customer_lending": true,
+      "stage_2_change_points": 0.1948693111,
+      "npl_change_points": -0.1518497858,
+      "change_rank": 5
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 431,
+      "gross_loans": 4485017.554774096,
+      "stage_2_first": 0.072581816,
+      "stage_2_last": 0.075316844,
+      "npl_first": 0.0150300645,
+      "npl_last": 0.013478546,
+      "coverage_last": 0.236642269,
+      "portfolio": "Residential mortgages",
+      "is_customer_lending": true,
+      "stage_2_change_points": 0.2735028039,
+      "npl_change_points": -0.1551518541,
+      "change_rank": 4
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 432,
+      "gross_loans": 1064438.7332890322,
+      "stage_2_first": 0.1138542736,
+      "stage_2_last": 0.1104736228,
+      "npl_first": 0.0535467352,
+      "npl_last": 0.0531281235,
+      "coverage_last": 0.5603604061,
+      "portfolio": "Consumer credit",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.3380650813,
+      "npl_change_points": -0.0418611682,
+      "change_rank": 3
+    },
+    {
+      "bank_group": "named banks",
+      "portfolio_id": 900,
+      "gross_loans": 2697243.4807363134,
+      "stage_2_first": 0.0033019273,
+      "stage_2_last": 0.0062457575,
+      "npl_first": 7.05711e-05,
+      "npl_last": 7.35682e-05,
+      "coverage_last": 0.5169328461,
+      "portfolio": "Cash at central banks and demand deposits",
+      "is_customer_lending": false,
+      "stage_2_change_points": 0.2943830159,
+      "npl_change_points": 0.0002997064,
+      "change_rank": 3
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 101,
+      "gross_loans": 198483.4870695304,
+      "stage_2_first": 0.0468467982,
+      "stage_2_last": 0.0204292847,
+      "npl_first": 0.0001071737,
+      "npl_last": 0.0001526479,
+      "coverage_last": 0.8616484707,
+      "portfolio": "Central banks (loans)",
+      "is_customer_lending": false,
+      "stage_2_change_points": -2.641751349,
+      "npl_change_points": 0.0045474247,
+      "change_rank": 1
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 102,
+      "gross_loans": 868127.306042709,
+      "stage_2_first": 0.0269980999,
+      "stage_2_last": 0.0303239171,
+      "npl_first": 0.0047281966,
+      "npl_last": 0.0043941099,
+      "coverage_last": 0.2499278901,
+      "portfolio": "Governments",
+      "is_customer_lending": false,
+      "stage_2_change_points": 0.3325817229,
+      "npl_change_points": -0.0334086702,
+      "change_rank": 3
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 201,
+      "gross_loans": 1068812.9643579808,
+      "stage_2_first": 0.0113947156,
+      "stage_2_last": 0.0102206528,
+      "npl_first": 0.0011780953,
+      "npl_last": 0.0009654388,
+      "coverage_last": 0.639460409,
+      "portfolio": "Banks",
+      "is_customer_lending": false,
+      "stage_2_change_points": -0.1174062876,
+      "npl_change_points": -0.0212656538,
+      "change_rank": 5
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 202,
+      "gross_loans": 1416909.9772645556,
+      "stage_2_first": 0.0456038265,
+      "stage_2_last": 0.0394355809,
+      "npl_first": 0.0054874197,
+      "npl_last": 0.0054309906,
+      "coverage_last": 0.4822229853,
+      "portfolio": "Other financial companies",
+      "is_customer_lending": false,
+      "stage_2_change_points": -0.6168245564,
+      "npl_change_points": -0.0056429078,
+      "change_rank": 2
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 301,
+      "gross_loans": 6015335.2670978885,
+      "stage_2_first": 0.1321366023,
+      "stage_2_last": 0.1282825497,
+      "npl_first": 0.0346393273,
+      "npl_last": 0.0332731028,
+      "coverage_last": 0.4323640191,
+      "portfolio": "Companies",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.3854052534,
+      "npl_change_points": -0.1366224526,
+      "change_rank": 2
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 311,
+      "gross_loans": 2404962.388394813,
+      "stage_2_first": 0.1424923756,
+      "stage_2_last": 0.1419283601,
+      "npl_first": 0.0454567073,
+      "npl_last": 0.0450026795,
+      "coverage_last": 0.4397759638,
+      "portfolio": "Small and medium companies",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.0564015471,
+      "npl_change_points": -0.045402782,
+      "change_rank": 6
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 312,
+      "gross_loans": 1327292.5992555441,
+      "stage_2_first": 0.1792795317,
+      "stage_2_last": 0.1640765396,
+      "npl_first": 0.0422215508,
+      "npl_last": 0.0416298925,
+      "coverage_last": 0.3355755027,
+      "portfolio": "Commercial property",
+      "is_customer_lending": true,
+      "stage_2_change_points": -1.5202992129,
+      "npl_change_points": -0.0591658304,
+      "change_rank": 1
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 401,
+      "gross_loans": 6767971.912824582,
+      "stage_2_first": 0.084399512,
+      "stage_2_last": 0.0833343005,
+      "npl_first": 0.0219925969,
+      "npl_last": 0.0210164338,
+      "coverage_last": 0.4122489609,
+      "portfolio": "Households",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.1065211505,
+      "npl_change_points": -0.0976163137,
+      "change_rank": 5
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 431,
+      "gross_loans": 4231674.001662826,
+      "stage_2_first": 0.072581816,
+      "stage_2_last": 0.0699894276,
+      "npl_first": 0.0150300645,
+      "npl_last": 0.0139329474,
+      "coverage_last": 0.2414707629,
+      "portfolio": "Residential mortgages",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.259238835,
+      "npl_change_points": -0.1097117089,
+      "change_rank": 4
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 432,
+      "gross_loans": 1062722.6788310325,
+      "stage_2_first": 0.1138542736,
+      "stage_2_last": 0.110372249,
+      "npl_first": 0.0535467352,
+      "npl_last": 0.0531700253,
+      "coverage_last": 0.560579546,
+      "portfolio": "Consumer credit",
+      "is_customer_lending": true,
+      "stage_2_change_points": -0.3482024596,
+      "npl_change_points": -0.0376709879,
+      "change_rank": 3
+    },
+    {
+      "bank_group": "same banks",
+      "portfolio_id": 900,
+      "gross_loans": 2612077.693306173,
+      "stage_2_first": 0.0033019273,
+      "stage_2_last": 0.006449398,
+      "npl_first": 7.05711e-05,
+      "npl_last": 7.59668e-05,
+      "coverage_last": 0.5169328461,
+      "portfolio": "Cash at central banks and demand deposits",
+      "is_customer_lending": false,
+      "stage_2_change_points": 0.3147470677,
+      "npl_change_points": 0.0005395726,
+      "change_rank": 4
+    }
+  ],
+  "without_one_bank": [
+    {
+      "area": "Austria",
+      "portfolio_id": 101,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 102,
+      "stage_2_lowest": -0.6524511127,
+      "stage_2_highest": 10.2799047192,
+      "npl_lowest": -0.8094876143,
+      "npl_highest": 0.0016725512
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 201,
+      "stage_2_lowest": -3.8334114549,
+      "stage_2_highest": -0.0020572788,
+      "npl_lowest": -0.0229246118,
+      "npl_highest": -0.0029733769
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 202,
+      "stage_2_lowest": -2.7017420757,
+      "stage_2_highest": 5.3253866919,
+      "npl_lowest": -0.1732891423,
+      "npl_highest": 0.1785250009
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 301,
+      "stage_2_lowest": 1.0586368842,
+      "stage_2_highest": 3.9509680757,
+      "npl_lowest": -0.1127031793,
+      "npl_highest": 1.0147853037
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 311,
+      "stage_2_lowest": -1.7158154065,
+      "stage_2_highest": 2.4113689205,
+      "npl_lowest": -0.2656146015,
+      "npl_highest": 1.4077947184
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 312,
+      "stage_2_lowest": -2.444881824,
+      "stage_2_highest": 3.5699115879,
+      "npl_lowest": -1.0315720586,
+      "npl_highest": -0.2998640133
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 401,
+      "stage_2_lowest": -5.2777167668,
+      "stage_2_highest": -3.0132677947,
+      "npl_lowest": -0.6576877131,
+      "npl_highest": -0.1096158142
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 431,
+      "stage_2_lowest": -6.1856067261,
+      "stage_2_highest": -2.8924431537,
+      "npl_lowest": -0.4996659854,
+      "npl_highest": 0.0072506938
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 432,
+      "stage_2_lowest": -4.0223236009,
+      "stage_2_highest": -1.7324157454,
+      "npl_lowest": -2.3678409746,
+      "npl_highest": -0.2714664161
+    },
+    {
+      "area": "Austria",
+      "portfolio_id": 900,
+      "stage_2_lowest": -0.0161828891,
+      "stage_2_highest": 0.0128163645,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0010680766
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 102,
+      "stage_2_lowest": -0.4173733837,
+      "stage_2_highest": 8.8252707304,
+      "npl_lowest": -0.2725796053,
+      "npl_highest": -0.1794732785
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.0633158136,
+      "stage_2_highest": 0.0047281635,
+      "npl_lowest": -0.1451068896,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 202,
+      "stage_2_lowest": -10.3913654529,
+      "stage_2_highest": 0.7888293015,
+      "npl_lowest": -0.2359955973,
+      "npl_highest": -0.1352331445
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 301,
+      "stage_2_lowest": -8.8819464264,
+      "stage_2_highest": -1.2478908114,
+      "npl_lowest": -0.3948624509,
+      "npl_highest": -0.0516647036
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 311,
+      "stage_2_lowest": -9.8631467906,
+      "stage_2_highest": -0.8009541,
+      "npl_lowest": -0.0524542514,
+      "npl_highest": -0.0021027283
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 312,
+      "stage_2_lowest": -9.4597260661,
+      "stage_2_highest": -1.9618556589,
+      "npl_lowest": -0.2919944561,
+      "npl_highest": 0.2424809
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 401,
+      "stage_2_lowest": -1.0539808066,
+      "stage_2_highest": 0.0600186746,
+      "npl_lowest": -0.049749112,
+      "npl_highest": -0.032751438
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 431,
+      "stage_2_lowest": -0.8528006293,
+      "stage_2_highest": 0.0595559853,
+      "npl_lowest": -0.0302833113,
+      "npl_highest": 0.0001887852
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 432,
+      "stage_2_lowest": -3.8277935574,
+      "stage_2_highest": -0.3405732103,
+      "npl_lowest": -0.0740786987,
+      "npl_highest": 0.1351838291
+    },
+    {
+      "area": "Belgium",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0009821712,
+      "npl_lowest": 0.0,
+      "npl_highest": 7.12e-08
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 101,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 102,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 201,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 202,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 301,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 311,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 312,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 401,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 431,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 432,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Cyprus",
+      "portfolio_id": 900,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 102,
+      "stage_2_lowest": -0.1119314068,
+      "stage_2_highest": -0.0258057272,
+      "npl_lowest": 0.0628562007,
+      "npl_highest": 0.1509117832
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.0116470298,
+      "stage_2_highest": -0.0060236811,
+      "npl_lowest": -0.0527842426,
+      "npl_highest": 0.0070675205
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 202,
+      "stage_2_lowest": -1.1681275441,
+      "stage_2_highest": -0.2217712974,
+      "npl_lowest": -0.0745797187,
+      "npl_highest": 0.0192663991
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 301,
+      "stage_2_lowest": -0.526925784,
+      "stage_2_highest": -0.201645229,
+      "npl_lowest": 0.0274259493,
+      "npl_highest": 0.0561283934
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 311,
+      "stage_2_lowest": -0.2061255684,
+      "stage_2_highest": -0.0943906026,
+      "npl_lowest": -0.0776131691,
+      "npl_highest": 0.1445921589
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 312,
+      "stage_2_lowest": -2.364316339,
+      "stage_2_highest": -0.3547329192,
+      "npl_lowest": -0.5322028106,
+      "npl_highest": -0.0431404481
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 401,
+      "stage_2_lowest": -0.1518866462,
+      "stage_2_highest": 0.0171242309,
+      "npl_lowest": -0.1064564746,
+      "npl_highest": -0.0199743425
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 431,
+      "stage_2_lowest": -0.1233977204,
+      "stage_2_highest": 0.0160469134,
+      "npl_lowest": -0.0623219156,
+      "npl_highest": 0.0725455947
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 432,
+      "stage_2_lowest": -1.0566959156,
+      "stage_2_highest": 0.0704516645,
+      "npl_lowest": -1.7506590894,
+      "npl_highest": -0.3773815175
+    },
+    {
+      "area": "Denmark",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0020775653,
+      "stage_2_highest": 0.0977829155,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0054257641
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 101,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 102,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 201,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 202,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 301,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 311,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 312,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 401,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 431,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 432,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Estonia",
+      "portfolio_id": 900,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 101,
+      "stage_2_lowest": -4.3435513859,
+      "stage_2_highest": 0.9480237226,
+      "npl_lowest": -0.0014036539,
+      "npl_highest": 0.0067380744
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 102,
+      "stage_2_lowest": 0.1464407888,
+      "stage_2_highest": 0.3852684674,
+      "npl_lowest": -0.0450515551,
+      "npl_highest": -0.0220249861
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.2209296552,
+      "stage_2_highest": 0.0672661609,
+      "npl_lowest": -0.0254985919,
+      "npl_highest": -0.0164584836
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 202,
+      "stage_2_lowest": -0.7617500698,
+      "stage_2_highest": -0.5145184421,
+      "npl_lowest": -0.0205485264,
+      "npl_highest": 0.0110441235
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 301,
+      "stage_2_lowest": -0.5216910114,
+      "stage_2_highest": -0.1724963912,
+      "npl_lowest": -0.151946812,
+      "npl_highest": -0.1183594133
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 311,
+      "stage_2_lowest": -0.3393955767,
+      "stage_2_highest": 0.1433120361,
+      "npl_lowest": -0.0945771974,
+      "npl_highest": -0.0174387107
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 312,
+      "stage_2_lowest": -1.7700215348,
+      "stage_2_highest": -0.9242263088,
+      "npl_lowest": -0.095069004,
+      "npl_highest": -0.0050372677
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 401,
+      "stage_2_lowest": -0.2167406228,
+      "stage_2_highest": -0.0239773819,
+      "npl_lowest": -0.1151036881,
+      "npl_highest": -0.0841218187
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 431,
+      "stage_2_lowest": -0.3792975059,
+      "stage_2_highest": -0.1905678188,
+      "npl_lowest": -0.12565551,
+      "npl_highest": -0.0952706427
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 432,
+      "stage_2_lowest": -0.4861666657,
+      "stage_2_highest": -0.1537728771,
+      "npl_lowest": -0.0785437385,
+      "npl_highest": 0.0308011646
+    },
+    {
+      "area": "Europe",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0834930338,
+      "stage_2_highest": 0.3402127703,
+      "npl_lowest": -0.0001418885,
+      "npl_highest": 0.001258738
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 102,
+      "stage_2_lowest": 0.405252491,
+      "stage_2_highest": 0.8207744731,
+      "npl_lowest": -0.0555901319,
+      "npl_highest": 0.0002092092
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.7752199672,
+      "stage_2_highest": -0.007256337,
+      "npl_lowest": -0.3046692732,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 202,
+      "stage_2_lowest": -0.5864787097,
+      "stage_2_highest": -0.2251500553,
+      "npl_lowest": -0.0652118352,
+      "npl_highest": -0.0236781093
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 301,
+      "stage_2_lowest": -0.7443344482,
+      "stage_2_highest": 0.5231624256,
+      "npl_lowest": -0.3668168214,
+      "npl_highest": 0.1925792996
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 311,
+      "stage_2_lowest": -0.3558515782,
+      "stage_2_highest": 1.6588937672,
+      "npl_lowest": -0.5619981207,
+      "npl_highest": 0.1527118865
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 312,
+      "stage_2_lowest": -0.0249004993,
+      "stage_2_highest": 0.072707275,
+      "npl_lowest": -1.3267930766,
+      "npl_highest": 0.1149983068
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 401,
+      "stage_2_lowest": -5.4660715253,
+      "stage_2_highest": -1.7965044439,
+      "npl_lowest": -0.5073820936,
+      "npl_highest": 0.0539514639
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 431,
+      "stage_2_lowest": -6.1221650707,
+      "stage_2_highest": -1.2988452737,
+      "npl_lowest": -0.3547037983,
+      "npl_highest": 0.0368868753
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 432,
+      "stage_2_lowest": -8.0141868413,
+      "stage_2_highest": -5.5162136179,
+      "npl_lowest": -0.9613899943,
+      "npl_highest": 1.1191981408
+    },
+    {
+      "area": "Finland",
+      "portfolio_id": 900,
+      "stage_2_lowest": -0.0115795694,
+      "stage_2_highest": 0.0,
+      "npl_lowest": -0.0056126755,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "France",
+      "portfolio_id": 101,
+      "stage_2_lowest": -0.1546438561,
+      "stage_2_highest": -0.0316704344,
+      "npl_lowest": -2.3142e-06,
+      "npl_highest": 0.0172576782
+    },
+    {
+      "area": "France",
+      "portfolio_id": 102,
+      "stage_2_lowest": 0.1344324544,
+      "stage_2_highest": 0.2877657796,
+      "npl_lowest": -0.0056513794,
+      "npl_highest": 0.0073849919
+    },
+    {
+      "area": "France",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.1626782803,
+      "stage_2_highest": -0.0178042839,
+      "npl_lowest": -0.0416053801,
+      "npl_highest": -0.011321417
+    },
+    {
+      "area": "France",
+      "portfolio_id": 202,
+      "stage_2_lowest": -0.4624565661,
+      "stage_2_highest": 0.2953236969,
+      "npl_lowest": -0.0819316982,
+      "npl_highest": 0.0667796911
+    },
+    {
+      "area": "France",
+      "portfolio_id": 301,
+      "stage_2_lowest": -0.3014324323,
+      "stage_2_highest": 0.6183479591,
+      "npl_lowest": -0.1417482591,
+      "npl_highest": -0.0563380303
+    },
+    {
+      "area": "France",
+      "portfolio_id": 311,
+      "stage_2_lowest": 0.2463987901,
+      "stage_2_highest": 1.3426691758,
+      "npl_lowest": 0.1511563386,
+      "npl_highest": 0.326002441
+    },
+    {
+      "area": "France",
+      "portfolio_id": 312,
+      "stage_2_lowest": -0.6177313326,
+      "stage_2_highest": 0.4215940164,
+      "npl_lowest": 0.0108744137,
+      "npl_highest": 0.1969038201
+    },
+    {
+      "area": "France",
+      "portfolio_id": 401,
+      "stage_2_lowest": 0.3290582409,
+      "stage_2_highest": 0.6112508671,
+      "npl_lowest": 0.0410229177,
+      "npl_highest": 0.1065150171
+    },
+    {
+      "area": "France",
+      "portfolio_id": 431,
+      "stage_2_lowest": -0.3538040855,
+      "stage_2_highest": 0.4179998576,
+      "npl_lowest": -0.0056714001,
+      "npl_highest": 0.0851710286
+    },
+    {
+      "area": "France",
+      "portfolio_id": 432,
+      "stage_2_lowest": 0.5255022351,
+      "stage_2_highest": 0.6996610121,
+      "npl_lowest": 0.0694071141,
+      "npl_highest": 0.278170764
+    },
+    {
+      "area": "France",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0638350909,
+      "stage_2_highest": 0.1388855533,
+      "npl_lowest": -0.0024962016,
+      "npl_highest": -0.0001021556
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0769764694,
+      "stage_2_highest": 2.2360516226,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.2150434576
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 102,
+      "stage_2_lowest": -0.0548329731,
+      "stage_2_highest": 0.3048417345,
+      "npl_lowest": -0.0900375342,
+      "npl_highest": -0.0063728099
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.5012365473,
+      "stage_2_highest": 0.3234279163,
+      "npl_lowest": -0.0250833207,
+      "npl_highest": 0.0006538254
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 202,
+      "stage_2_lowest": -0.9829077207,
+      "stage_2_highest": -0.145476191,
+      "npl_lowest": 0.0428172246,
+      "npl_highest": 0.1582971892
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 301,
+      "stage_2_lowest": -1.2090552486,
+      "stage_2_highest": 1.2158672163,
+      "npl_lowest": -0.0049763326,
+      "npl_highest": 0.1933317825
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 311,
+      "stage_2_lowest": -0.1864203974,
+      "stage_2_highest": 0.8688312858,
+      "npl_lowest": -0.1406301775,
+      "npl_highest": 0.6636054274
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 312,
+      "stage_2_lowest": -2.7488081951,
+      "stage_2_highest": 1.4900949884,
+      "npl_lowest": 0.8277200656,
+      "npl_highest": 1.3157202877
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 401,
+      "stage_2_lowest": 1.1166129831,
+      "stage_2_highest": 2.0127550584,
+      "npl_lowest": -0.060517651,
+      "npl_highest": 0.0603584295
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 431,
+      "stage_2_lowest": 0.199481458,
+      "stage_2_highest": 1.6808139675,
+      "npl_lowest": -0.036824756,
+      "npl_highest": 0.0425908718
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 432,
+      "stage_2_lowest": 0.7921778763,
+      "stage_2_highest": 4.2153440881,
+      "npl_lowest": 0.1360932462,
+      "npl_highest": 0.978138985
+    },
+    {
+      "area": "Germany",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0542796951,
+      "stage_2_highest": 1.4414696664,
+      "npl_lowest": 0.0016547023,
+      "npl_highest": 0.0052639425
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 102,
+      "stage_2_lowest": -8.001257826,
+      "stage_2_highest": 0.2568941512,
+      "npl_lowest": -0.476135652,
+      "npl_highest": -0.0565627164
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 201,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0001367232,
+      "npl_lowest": -0.3703481149,
+      "npl_highest": 0.0490237989
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 202,
+      "stage_2_lowest": -0.0376373689,
+      "stage_2_highest": 0.0492813907,
+      "npl_lowest": -0.0550718841,
+      "npl_highest": -0.010877759
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 301,
+      "stage_2_lowest": -0.7553895642,
+      "stage_2_highest": 0.116406498,
+      "npl_lowest": -0.838652519,
+      "npl_highest": -0.613553376
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 311,
+      "stage_2_lowest": -0.441467777,
+      "stage_2_highest": 0.5963698745,
+      "npl_lowest": -1.1619508806,
+      "npl_highest": -0.8968246527
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 312,
+      "stage_2_lowest": -2.0234282629,
+      "stage_2_highest": -0.6497165395,
+      "npl_lowest": -1.1891973859,
+      "npl_highest": -0.8255050204
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 401,
+      "stage_2_lowest": -4.218611342,
+      "stage_2_highest": -1.3395903268,
+      "npl_lowest": -2.0360885131,
+      "npl_highest": -0.5818971396
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 431,
+      "stage_2_lowest": -4.8404518678,
+      "stage_2_highest": -1.4087386168,
+      "npl_lowest": -1.4827908703,
+      "npl_highest": -0.3548088227
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 432,
+      "stage_2_lowest": -3.0017182443,
+      "stage_2_highest": -1.8141562648,
+      "npl_lowest": -1.5508749169,
+      "npl_highest": -0.231916205
+    },
+    {
+      "area": "Greece",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0002075521
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 102,
+      "stage_2_lowest": 5.4032918452,
+      "stage_2_highest": 52.8490454637,
+      "npl_lowest": -0.0043746939,
+      "npl_highest": 0.0725477486
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.0447320766,
+      "stage_2_highest": 0.0873116715,
+      "npl_lowest": -0.0049511584,
+      "npl_highest": -1.97244e-05
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 202,
+      "stage_2_lowest": -27.4908518815,
+      "stage_2_highest": 8.2431195744,
+      "npl_lowest": -0.4329492232,
+      "npl_highest": 27.2421076598
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 301,
+      "stage_2_lowest": -0.4491195618,
+      "stage_2_highest": 0.5037730545,
+      "npl_lowest": -0.6179343084,
+      "npl_highest": -0.5790262259
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 311,
+      "stage_2_lowest": -2.7738063848,
+      "stage_2_highest": -1.4890698873,
+      "npl_lowest": -0.9417176579,
+      "npl_highest": -0.7853372486
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 312,
+      "stage_2_lowest": -2.7599253373,
+      "stage_2_highest": -1.2863017167,
+      "npl_lowest": -0.5560481821,
+      "npl_highest": -0.3008502021
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 401,
+      "stage_2_lowest": -2.6060469108,
+      "stage_2_highest": -0.1929833961,
+      "npl_lowest": -0.5236527391,
+      "npl_highest": -0.5120134888
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 431,
+      "stage_2_lowest": -1.306235172,
+      "stage_2_highest": -0.3135119577,
+      "npl_lowest": -0.6648557595,
+      "npl_highest": -0.2935352707
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 432,
+      "stage_2_lowest": -1.8762914481,
+      "stage_2_highest": -0.2597311639,
+      "npl_lowest": -0.6996338333,
+      "npl_highest": -0.0581192241
+    },
+    {
+      "area": "Hungary",
+      "portfolio_id": 900,
+      "stage_2_lowest": -0.0013719666,
+      "stage_2_highest": 0.0046545761,
+      "npl_lowest": -0.005730857,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 102,
+      "stage_2_lowest": -0.4567831029,
+      "stage_2_highest": 7.7157147667,
+      "npl_lowest": -0.2267536675,
+      "npl_highest": -0.0074993321
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.1031036406,
+      "stage_2_highest": -2.82755e-05,
+      "npl_lowest": -9.09184e-05,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 202,
+      "stage_2_lowest": -1.1611488525,
+      "stage_2_highest": 7.5338992743,
+      "npl_lowest": -0.0619398707,
+      "npl_highest": -0.0138748169
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 301,
+      "stage_2_lowest": 1.689503634,
+      "stage_2_highest": 3.4766006736,
+      "npl_lowest": -0.0645695867,
+      "npl_highest": 0.2900860057
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 311,
+      "stage_2_lowest": -3.2071092054,
+      "stage_2_highest": 7.6233419464,
+      "npl_lowest": -0.4885541757,
+      "npl_highest": 0.5048458346
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 312,
+      "stage_2_lowest": -5.1351467029,
+      "stage_2_highest": 0.3831506108,
+      "npl_lowest": -0.8794848593,
+      "npl_highest": 0.1735781632
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 401,
+      "stage_2_lowest": -2.3270383918,
+      "stage_2_highest": -1.3208164993,
+      "npl_lowest": -0.3752090842,
+      "npl_highest": -0.2899382143
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 431,
+      "stage_2_lowest": -1.4155795751,
+      "stage_2_highest": -0.4829717032,
+      "npl_lowest": -0.2531444978,
+      "npl_highest": -0.2174349012
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 432,
+      "stage_2_lowest": -11.0350276468,
+      "stage_2_highest": -6.8974160192,
+      "npl_lowest": -2.3923240129,
+      "npl_highest": -0.7516185018
+    },
+    {
+      "area": "Ireland",
+      "portfolio_id": 900,
+      "stage_2_lowest": -0.0296440145,
+      "stage_2_highest": -0.0004447094,
+      "npl_lowest": -1.76816e-05,
+      "npl_highest": 3.03851e-05
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 101,
+      "stage_2_lowest": -7.4125430077,
+      "stage_2_highest": 19.3232510564,
+      "npl_lowest": 0.0,
+      "npl_highest": 7.3e-09
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 102,
+      "stage_2_lowest": -1.1726449018,
+      "stage_2_highest": -0.6505085763,
+      "npl_lowest": -0.2916569763,
+      "npl_highest": -0.1727669745
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.231151604,
+      "stage_2_highest": 0.3489931882,
+      "npl_lowest": -0.0656616347,
+      "npl_highest": -0.0070162784
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 202,
+      "stage_2_lowest": -1.9944628747,
+      "stage_2_highest": -1.6321071438,
+      "npl_lowest": -0.2716716442,
+      "npl_highest": -0.1310873435
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 301,
+      "stage_2_lowest": -1.2989007377,
+      "stage_2_highest": -0.1421860123,
+      "npl_lowest": -0.3634648147,
+      "npl_highest": -0.132801048
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 311,
+      "stage_2_lowest": -1.1252598479,
+      "stage_2_highest": 0.2044064883,
+      "npl_lowest": -0.5883580515,
+      "npl_highest": -0.2059291293
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 312,
+      "stage_2_lowest": -1.614035453,
+      "stage_2_highest": -0.7065737366,
+      "npl_lowest": -0.8021936826,
+      "npl_highest": -0.383569196
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 401,
+      "stage_2_lowest": -0.8770336147,
+      "stage_2_highest": -0.5995985137,
+      "npl_lowest": -0.2803749174,
+      "npl_highest": -0.1871622652
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 431,
+      "stage_2_lowest": -1.2027105894,
+      "stage_2_highest": -0.8428392605,
+      "npl_lowest": -0.2249352937,
+      "npl_highest": -0.1296113245
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 432,
+      "stage_2_lowest": 0.2132842056,
+      "stage_2_highest": 0.5475272314,
+      "npl_lowest": -0.5542381075,
+      "npl_highest": -0.2757824006
+    },
+    {
+      "area": "Italy",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.3786988561,
+      "stage_2_highest": 0.7930178936,
+      "npl_lowest": 6.73377e-05,
+      "npl_highest": 0.0108597259
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 102,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 201,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 202,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 301,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 311,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 312,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 401,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 431,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 432,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Latvia",
+      "portfolio_id": 900,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 102,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 201,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0019554437,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 202,
+      "stage_2_lowest": 0.1241546432,
+      "stage_2_highest": 0.154093014,
+      "npl_lowest": -0.2886245994,
+      "npl_highest": 0.014833232
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 301,
+      "stage_2_lowest": 0.2667629706,
+      "stage_2_highest": 0.5384253067,
+      "npl_lowest": 0.0471968724,
+      "npl_highest": 0.2281481324
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 311,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 312,
+      "stage_2_lowest": 0.5059426827,
+      "stage_2_highest": 1.0986671147,
+      "npl_lowest": -0.7600395372,
+      "npl_highest": 0.4555958865
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 401,
+      "stage_2_lowest": 0.0398495043,
+      "stage_2_highest": 0.4754812728,
+      "npl_lowest": -0.3177365817,
+      "npl_highest": -0.2487276587
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 431,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0619099852,
+      "npl_lowest": -0.5822549206,
+      "npl_highest": -0.3306066467
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 432,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Liechtenstein",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 102,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 2.5422288867,
+      "npl_lowest": -0.00853063,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 201,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 202,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 5.4199903915,
+      "npl_lowest": -0.0011365794,
+      "npl_highest": 6.3266842388
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 301,
+      "stage_2_lowest": -0.2675440037,
+      "stage_2_highest": 0.0,
+      "npl_lowest": -37.9181982794,
+      "npl_highest": -0.9914961419
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 311,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 312,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 401,
+      "stage_2_lowest": -1.301820128,
+      "stage_2_highest": 0.1656455115,
+      "npl_lowest": -2.0190046594,
+      "npl_highest": 0.6461218134
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 431,
+      "stage_2_lowest": 0.6818444233,
+      "stage_2_highest": 0.6818444233,
+      "npl_lowest": 0.7508322364,
+      "npl_highest": 0.7508322364
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 432,
+      "stage_2_lowest": -1.4170385699,
+      "stage_2_highest": -0.6031779104,
+      "npl_lowest": -1.7119073632,
+      "npl_highest": 0.148286455
+    },
+    {
+      "area": "Lithuania",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.1086263177,
+      "npl_lowest": -4.55556e-05,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 102,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 201,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 202,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 301,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 311,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 312,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 401,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 431,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 432,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Luxembourg",
+      "portfolio_id": 900,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 101,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 102,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 201,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": -0.0001966523,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 202,
+      "stage_2_lowest": -1.6737642776,
+      "stage_2_highest": 10.940040853,
+      "npl_lowest": -5.0133954588,
+      "npl_highest": -0.6969484662
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 301,
+      "stage_2_lowest": -3.8252307321,
+      "stage_2_highest": 0.6872888869,
+      "npl_lowest": -0.7662625964,
+      "npl_highest": 0.3090182052
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 311,
+      "stage_2_lowest": -1.0877138641,
+      "stage_2_highest": -0.9497540958,
+      "npl_lowest": -6.7899449957,
+      "npl_highest": -0.9397586272
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 312,
+      "stage_2_lowest": -7.1354895251,
+      "stage_2_highest": -1.4410128591,
+      "npl_lowest": -10.5487733745,
+      "npl_highest": -1.6600999966
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 401,
+      "stage_2_lowest": -0.8478777433,
+      "stage_2_highest": -0.0107499686,
+      "npl_lowest": -0.109503286,
+      "npl_highest": 0.1510879754
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 431,
+      "stage_2_lowest": -0.4967992002,
+      "stage_2_highest": -0.0356658477,
+      "npl_lowest": -0.1961536637,
+      "npl_highest": 0.1183431532
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 432,
+      "stage_2_lowest": -0.6853550201,
+      "stage_2_highest": 6.7424157646,
+      "npl_lowest": -0.346539832,
+      "npl_highest": 8.5388621318
+    },
+    {
+      "area": "Malta",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 102,
+      "stage_2_lowest": 0.229972637,
+      "stage_2_highest": 0.7406801815,
+      "npl_lowest": -0.3704915395,
+      "npl_highest": -0.1889792459
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.0633315812,
+      "stage_2_highest": 0.0227723494,
+      "npl_lowest": -0.0165727272,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 202,
+      "stage_2_lowest": -0.5698740341,
+      "stage_2_highest": -0.1142014072,
+      "npl_lowest": -0.1014589457,
+      "npl_highest": -0.079706564
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 301,
+      "stage_2_lowest": -2.4199853189,
+      "stage_2_highest": 1.9157144957,
+      "npl_lowest": -0.3766819401,
+      "npl_highest": 0.3713106302
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 311,
+      "stage_2_lowest": -2.7548759458,
+      "stage_2_highest": -0.3588884046,
+      "npl_lowest": 0.0050788429,
+      "npl_highest": 0.5320573378
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 312,
+      "stage_2_lowest": -2.5654596249,
+      "stage_2_highest": -1.9088256679,
+      "npl_lowest": -0.0942751891,
+      "npl_highest": -0.0180952077
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 401,
+      "stage_2_lowest": 0.5286976239,
+      "stage_2_highest": 2.5460410855,
+      "npl_lowest": -0.0190293107,
+      "npl_highest": 0.2346325514
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 431,
+      "stage_2_lowest": 0.3874681491,
+      "stage_2_highest": 2.776891384,
+      "npl_lowest": -0.0317742882,
+      "npl_highest": 0.2993179019
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 432,
+      "stage_2_lowest": -0.0244338144,
+      "stage_2_highest": 0.0819039489,
+      "npl_lowest": -0.6491344119,
+      "npl_highest": 0.0688392267
+    },
+    {
+      "area": "Netherlands",
+      "portfolio_id": 900,
+      "stage_2_lowest": -0.0021327505,
+      "stage_2_highest": 0.1644654472,
+      "npl_lowest": 0.0,
+      "npl_highest": 1.6997e-06
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 101,
+      "stage_2_lowest": null,
+      "stage_2_highest": null,
+      "npl_lowest": null,
+      "npl_highest": null
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 102,
+      "stage_2_lowest": -0.8484751322,
+      "stage_2_highest": -0.0004171189,
+      "npl_lowest": 0.0,
+      "npl_highest": 8.43261e-05
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.0056775066,
+      "stage_2_highest": 0.0,
+      "npl_lowest": -0.0228318148,
+      "npl_highest": 0.0145997175
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 202,
+      "stage_2_lowest": -9.8292602982,
+      "stage_2_highest": -1.2900003806,
+      "npl_lowest": -0.0562623336,
+      "npl_highest": 0.0559475963
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 301,
+      "stage_2_lowest": -2.5128497584,
+      "stage_2_highest": -2.2830131593,
+      "npl_lowest": -0.1014621366,
+      "npl_highest": 0.2303797375
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 311,
+      "stage_2_lowest": -3.1205754597,
+      "stage_2_highest": -1.4810822605,
+      "npl_lowest": -0.2483919388,
+      "npl_highest": -0.1298800416
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 312,
+      "stage_2_lowest": -4.5880976418,
+      "stage_2_highest": -3.4012095492,
+      "npl_lowest": 0.1654914017,
+      "npl_highest": 0.4853478594
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 401,
+      "stage_2_lowest": -0.8131833765,
+      "stage_2_highest": -0.5186050082,
+      "npl_lowest": -0.243858091,
+      "npl_highest": -0.0683769481
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 431,
+      "stage_2_lowest": -0.3115537429,
+      "stage_2_highest": -0.1187675302,
+      "npl_lowest": -0.1764335542,
+      "npl_highest": -0.0110529073
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 432,
+      "stage_2_lowest": -2.4394570143,
+      "stage_2_highest": 0.3271373581,
+      "npl_lowest": -2.1080579997,
+      "npl_highest": 0.8420267814
+    },
+    {
+      "area": "Norway",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 102,
+      "stage_2_lowest": -12.7065166881,
+      "stage_2_highest": -3.479423963,
+      "npl_lowest": -0.1068820285,
+      "npl_highest": 0.8796098935
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.0002386739,
+      "stage_2_highest": -0.0001279414,
+      "npl_lowest": -0.5586196242,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 202,
+      "stage_2_lowest": -1.2704092497,
+      "stage_2_highest": 0.6287618617,
+      "npl_lowest": -1.3316097406,
+      "npl_highest": 0.0021872608
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 301,
+      "stage_2_lowest": -5.8509018902,
+      "stage_2_highest": 1.892281734,
+      "npl_lowest": 0.2106766938,
+      "npl_highest": 0.9034986478
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 311,
+      "stage_2_lowest": -0.9128331385,
+      "stage_2_highest": 1.0785828429,
+      "npl_lowest": -1.1431122647,
+      "npl_highest": -0.8890796809
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 312,
+      "stage_2_lowest": -4.203894257,
+      "stage_2_highest": 2.4008032913,
+      "npl_lowest": -1.7988890514,
+      "npl_highest": -0.3526207457
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 401,
+      "stage_2_lowest": -1.1361634167,
+      "stage_2_highest": -1.0069852258,
+      "npl_lowest": -1.2672361441,
+      "npl_highest": -0.4218748994
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 431,
+      "stage_2_lowest": -1.8138972711,
+      "stage_2_highest": -1.2761707595,
+      "npl_lowest": -0.2263320485,
+      "npl_highest": -0.186928027
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 432,
+      "stage_2_lowest": -1.6844254195,
+      "stage_2_highest": 0.204940405,
+      "npl_lowest": -2.1920618622,
+      "npl_highest": -1.5304223096
+    },
+    {
+      "area": "Poland",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 3.79e-08,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 102,
+      "stage_2_lowest": -2.1584154525,
+      "stage_2_highest": 1.1725647225,
+      "npl_lowest": -0.0445614121,
+      "npl_highest": 0.0824309123
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.2174111808,
+      "stage_2_highest": 0.7099016171,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 202,
+      "stage_2_lowest": -3.5865556804,
+      "stage_2_highest": 7.2308988613,
+      "npl_lowest": -4.3415863163,
+      "npl_highest": -2.4650948776
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 301,
+      "stage_2_lowest": -2.0076199747,
+      "stage_2_highest": -0.9555009976,
+      "npl_lowest": -1.1241039567,
+      "npl_highest": -0.9637148555
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 311,
+      "stage_2_lowest": -2.7383387026,
+      "stage_2_highest": -1.5205335533,
+      "npl_lowest": -1.4086021445,
+      "npl_highest": -1.0524077059
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 312,
+      "stage_2_lowest": -3.8046220226,
+      "stage_2_highest": -2.1609932097,
+      "npl_lowest": -3.0152119015,
+      "npl_highest": -0.0598306769
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 401,
+      "stage_2_lowest": -0.4196241228,
+      "stage_2_highest": -0.0850229894,
+      "npl_lowest": -0.3621251932,
+      "npl_highest": -0.2106078132
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 431,
+      "stage_2_lowest": -0.3045515596,
+      "stage_2_highest": -0.0744115551,
+      "npl_lowest": -0.2512511508,
+      "npl_highest": -0.1779102361
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 432,
+      "stage_2_lowest": -0.0347746184,
+      "stage_2_highest": 0.8972218721,
+      "npl_lowest": -0.3824664713,
+      "npl_highest": -0.0121468916
+    },
+    {
+      "area": "Portugal",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 102,
+      "stage_2_lowest": -3.5462111396,
+      "stage_2_highest": 0.2256161513,
+      "npl_lowest": -0.0402446113,
+      "npl_highest": -0.0264490026
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.0134871526,
+      "stage_2_highest": 0.0,
+      "npl_lowest": -0.0286460302,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 202,
+      "stage_2_lowest": -3.9246523955,
+      "stage_2_highest": -1.3773188265,
+      "npl_lowest": 0.0268989551,
+      "npl_highest": 0.3132224013
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 301,
+      "stage_2_lowest": -3.7665812022,
+      "stage_2_highest": -0.3332080186,
+      "npl_lowest": 0.8151201477,
+      "npl_highest": 1.382460826
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 311,
+      "stage_2_lowest": -1.4812498836,
+      "stage_2_highest": 0.1383041933,
+      "npl_lowest": 1.2397811314,
+      "npl_highest": 3.0850521657
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 312,
+      "stage_2_lowest": -4.9130832866,
+      "stage_2_highest": -1.3545935411,
+      "npl_lowest": -0.796413211,
+      "npl_highest": 0.6347550909
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 401,
+      "stage_2_lowest": -1.3540597736,
+      "stage_2_highest": -0.7778825087,
+      "npl_lowest": -0.5554296057,
+      "npl_highest": -0.2633619625
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 431,
+      "stage_2_lowest": -1.2615219386,
+      "stage_2_highest": -0.8774684696,
+      "npl_lowest": -0.2172869223,
+      "npl_highest": -0.1968346412
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 432,
+      "stage_2_lowest": -2.7857353519,
+      "stage_2_highest": -0.1102833943,
+      "npl_lowest": -2.7826657816,
+      "npl_highest": -0.9941240823
+    },
+    {
+      "area": "Romania",
+      "portfolio_id": 900,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 102,
+      "stage_2_lowest": -2.2876886251,
+      "stage_2_highest": 0.1398130461,
+      "npl_lowest": -0.4255098084,
+      "npl_highest": -0.1147448994
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.0024225672,
+      "stage_2_highest": 0.0003965066,
+      "npl_lowest": -0.0442600581,
+      "npl_highest": 0.0234917814
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 202,
+      "stage_2_lowest": -4.0205564118,
+      "stage_2_highest": 0.0161373324,
+      "npl_lowest": -0.1426492766,
+      "npl_highest": 0.5413624283
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 301,
+      "stage_2_lowest": -0.4165553815,
+      "stage_2_highest": 3.1962518174,
+      "npl_lowest": -0.1630106014,
+      "npl_highest": 0.0482782057
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 311,
+      "stage_2_lowest": -0.7826646982,
+      "stage_2_highest": 0.0443743541,
+      "npl_lowest": -0.8166331355,
+      "npl_highest": -0.5182526459
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 312,
+      "stage_2_lowest": -1.8761204617,
+      "stage_2_highest": -0.9787189185,
+      "npl_lowest": -1.5857240482,
+      "npl_highest": -0.7457941929
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 401,
+      "stage_2_lowest": -8.4865638481,
+      "stage_2_highest": 1.8079682248,
+      "npl_lowest": -0.7322861861,
+      "npl_highest": -0.1327325433
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 431,
+      "stage_2_lowest": -8.928471487,
+      "stage_2_highest": 0.5093529659,
+      "npl_lowest": -1.4129249309,
+      "npl_highest": -0.1731467687
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 432,
+      "stage_2_lowest": -9.2568937533,
+      "stage_2_highest": 2.4130262431,
+      "npl_lowest": -0.9389892586,
+      "npl_highest": -0.0459123878
+    },
+    {
+      "area": "Slovenia",
+      "portfolio_id": 900,
+      "stage_2_lowest": -0.1097944129,
+      "stage_2_highest": -0.0008334115,
+      "npl_lowest": -0.0274779102,
+      "npl_highest": -1.41342e-05
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 2.97078e-05
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 102,
+      "stage_2_lowest": -0.2144233186,
+      "stage_2_highest": -0.1510319797,
+      "npl_lowest": -0.0094558772,
+      "npl_highest": 0.1050415756
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 201,
+      "stage_2_lowest": -0.0141431406,
+      "stage_2_highest": 0.0014113746,
+      "npl_lowest": -0.0430031394,
+      "npl_highest": -0.004255095
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 202,
+      "stage_2_lowest": 0.0171755755,
+      "stage_2_highest": 0.442094309,
+      "npl_lowest": -0.0437020387,
+      "npl_highest": 0.1296830145
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 301,
+      "stage_2_lowest": -1.06193492,
+      "stage_2_highest": -0.7508862665,
+      "npl_lowest": -0.6030607631,
+      "npl_highest": -0.3429095013
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 311,
+      "stage_2_lowest": -1.0653978976,
+      "stage_2_highest": -0.690349048,
+      "npl_lowest": -0.6989136349,
+      "npl_highest": -0.2481009216
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 312,
+      "stage_2_lowest": 0.0562248021,
+      "stage_2_highest": 1.0508793662,
+      "npl_lowest": -0.967738343,
+      "npl_highest": -0.7029685306
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 401,
+      "stage_2_lowest": -1.3287214719,
+      "stage_2_highest": -0.4896565805,
+      "npl_lowest": -0.3495725202,
+      "npl_highest": -0.1897795302
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 431,
+      "stage_2_lowest": -1.0722249388,
+      "stage_2_highest": -0.2921392992,
+      "npl_lowest": -0.4005415375,
+      "npl_highest": -0.2506093081
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 432,
+      "stage_2_lowest": -2.0280968699,
+      "stage_2_highest": -0.5634478275,
+      "npl_lowest": 0.0492116988,
+      "npl_highest": 0.1209051283
+    },
+    {
+      "area": "Spain",
+      "portfolio_id": 900,
+      "stage_2_lowest": -0.0018012126,
+      "stage_2_highest": 6.38e-07,
+      "npl_lowest": -0.0012318397,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 101,
+      "stage_2_lowest": 0.0,
+      "stage_2_highest": 0.192321994,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 102,
+      "stage_2_lowest": -0.2471416974,
+      "stage_2_highest": 0.0021243008,
+      "npl_lowest": 1.32296e-05,
+      "npl_highest": 4.59499e-05
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 201,
+      "stage_2_lowest": 0.1089663169,
+      "stage_2_highest": 1.292663023,
+      "npl_lowest": -0.0017262583,
+      "npl_highest": 0.0026947378
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 202,
+      "stage_2_lowest": -1.0331202356,
+      "stage_2_highest": -0.6675322636,
+      "npl_lowest": -0.0774657954,
+      "npl_highest": 0.1239193463
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 301,
+      "stage_2_lowest": -2.2046212096,
+      "stage_2_highest": -0.8314221912,
+      "npl_lowest": -0.0816911442,
+      "npl_highest": -0.0091082084
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 311,
+      "stage_2_lowest": -1.4424616107,
+      "stage_2_highest": -0.3334723267,
+      "npl_lowest": -0.0882676641,
+      "npl_highest": -0.0328769214
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 312,
+      "stage_2_lowest": -1.890306503,
+      "stage_2_highest": -0.8935139869,
+      "npl_lowest": -0.1185752261,
+      "npl_highest": -0.0482584063
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 401,
+      "stage_2_lowest": -0.4288451063,
+      "stage_2_highest": 0.7884003824,
+      "npl_lowest": -0.0379838646,
+      "npl_highest": -0.0190893941
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 431,
+      "stage_2_lowest": -0.4521993735,
+      "stage_2_highest": 0.8292257498,
+      "npl_lowest": -0.0367058619,
+      "npl_highest": 0.0077694118
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 432,
+      "stage_2_lowest": -0.7303279875,
+      "stage_2_highest": 1.3984871098,
+      "npl_lowest": -0.6013119656,
+      "npl_highest": 0.3198854081
+    },
+    {
+      "area": "Sweden",
+      "portfolio_id": 900,
+      "stage_2_lowest": -0.0213583888,
+      "stage_2_highest": 0.0,
+      "npl_lowest": 0.0,
+      "npl_highest": 0.0
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "Jun 2025": {
+    "total": {
+      "Loans": 17377445.853550825,
+      "Stage 2 Share": 0.0885710541615405,
+      "Non-Performing Ratio": 0.018373103633749145,
+      "Coverage Ratio": 0.41665388253377983,
+      "CET1 Ratio": 0.16330990631757508,
+      "Stage 2 Change (points)": -0.16525236919484182,
+      "Non-Performing Change (points)": -0.0473397133925902
+    },
+    "Portfolio = Commercial property": {
+      "Loans": 1476006.9014534117,
+      "Stage 2 Share": 0.16121082758727917,
+      "Non-Performing Ratio": 0.04115736443840931,
+      "Coverage Ratio": 0.32287427326419565,
+      "CET1 Ratio": 0.16330990631757508,
+      "Stage 2 Change (points)": -1.4650974010739088,
+      "Non-Performing Change (points)": -0.0871876717878993
+    },
+    "Country = France and Portfolio = Small and medium companies": {
+      "Loans": 898850.5999922999,
+      "Stage 2 Share": 0.15675044229534585,
+      "Non-Performing Ratio": 0.04950756426301681,
+      "Coverage Ratio": 0.425541076647452,
+      "CET1 Ratio": 0.15999098291389735,
+      "Stage 2 Change (points)": 0.8866903675109089,
+      "Non-Performing Change (points)": 0.23651033763493895
+    },
+    "Country = Germany and Portfolio = Consumer credit": {
+      "Loans": 106779.3990983001,
+      "Stage 2 Share": 0.3505118247333316,
+      "Non-Performing Ratio": 0.03847109368148886,
+      "Coverage Ratio": 0.6284239021371489,
+      "CET1 Ratio": 0.17301509844402146,
+      "Stage 2 Change (points)": 2.904736847227257,
+      "Non-Performing Change (points)": 0.39437965883623166
+    },
+    "Country = Spain": {
+      "Loans": 2443314.8290150003,
+      "Stage 2 Share": 0.0600503337247577,
+      "Non-Performing Ratio": 0.025594577112794305,
+      "Coverage Ratio": 0.45465036109302015,
+      "CET1 Ratio": 0.1318200444099273,
+      "Stage 2 Change (points)": -0.7788089032864244,
+      "Non-Performing Change (points)": -0.2185527644784059
+    },
+    "Is In Every Quarter = TRUE and Portfolio = Residential mortgages": {
+      "Loans": 4231674.001662829,
+      "Stage 2 Share": 0.06998942763572465,
+      "Non-Performing Ratio": 0.013932947417680495,
+      "Coverage Ratio": 0.24147076291811798,
+      "CET1 Ratio": 0.15849067864817884,
+      "Stage 2 Change (points)": -0.2592388350082159,
+      "Non-Performing Change (points)": -0.10971170887845855
+    }
+  },
+  "Dec 2024": {
+    "total": {
+      "Loans": 16986641.330225714,
+      "Stage 2 Share": 0.09157113313499955,
+      "Non-Performing Ratio": 0.01882444654893142,
+      "Coverage Ratio": 0.4119226131345459,
+      "CET1 Ratio": 0.16233097513045974,
+      "Stage 2 Change (points)": 0.13475552815106345,
+      "Non-Performing Change (points)": -0.0022054218743627896
+    },
+    "Portfolio = Commercial property": {
+      "Loans": 1465448.989137944,
+      "Stage 2 Share": 0.1690323886568396,
+      "Non-Performing Ratio": 0.04221319479113743,
+      "Coverage Ratio": 0.31326883899396013,
+      "CET1 Ratio": 0.16233097513045974,
+      "Stage 2 Change (points)": -0.682941294117867,
+      "Non-Performing Change (points)": 0.018395363484912525
+    },
+    "Country = France and Portfolio = Small and medium companies": {
+      "Loans": 898183.9457724801,
+      "Stage 2 Share": 0.1518707594551502,
+      "Non-Performing Ratio": 0.04720679376810025,
+      "Coverage Ratio": 0.4256632714330503,
+      "CET1 Ratio": 0.16091611997023608,
+      "Stage 2 Change (points)": 0.39872208349134297,
+      "Non-Performing Change (points)": 0.006433288143282978
+    },
+    "Country = Germany and Portfolio = Consumer credit": {
+      "Loans": 104666.99434676129,
+      "Stage 2 Share": 0.35420234537358847,
+      "Non-Performing Ratio": 0.03704421417523532,
+      "Coverage Ratio": 0.6239842759321202,
+      "CET1 Ratio": 0.17183802882833202,
+      "Stage 2 Change (points)": 3.273788911252945,
+      "Non-Performing Change (points)": 0.25169170821087716
+    },
+    "Country = Spain": {
+      "Loans": 2441923.4521959997,
+      "Stage 2 Share": 0.06550525867309662,
+      "Non-Performing Ratio": 0.02681525414027125,
+      "Coverage Ratio": 0.44181631012834993,
+      "CET1 Ratio": 0.1288393163577926,
+      "Stage 2 Change (points)": -0.233316408452533,
+      "Non-Performing Change (points)": -0.09648506173071149
+    },
+    "Is In Every Quarter = TRUE and Portfolio = Residential mortgages": {
+      "Loans": 4195435.160250518,
+      "Stage 2 Share": 0.07145594873511336,
+      "Non-Performing Ratio": 0.014636838547428983,
+      "Coverage Ratio": 0.24704239222373367,
+      "CET1 Ratio": 0.1578660663633915,
+      "Stage 2 Change (points)": -0.11258672506934408,
+      "Non-Performing Change (points)": -0.03932259590360976
+    }
+  }
+}

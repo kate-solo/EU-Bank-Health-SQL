@@ -1,0 +1,456 @@
+dimension,code,label
+Country,0,Total / No breakdown
+Country,1,Austria
+Country,2,Belgium
+Country,3,Bulgaria
+Country,4,Cyprus
+Country,5,Czech Republic
+Country,6,Denmark
+Country,7,Estonia
+Country,8,Finland
+Country,9,France
+Country,10,Germany
+Country,11,Greece
+Country,12,Hungary
+Country,13,Iceland
+Country,14,Ireland
+Country,15,Italy
+Country,16,Latvia
+Country,17,Liechtenstein
+Country,18,Lithuania
+Country,19,Luxembourg
+Country,20,Malta
+Country,21,Netherlands
+Country,22,Norway
+Country,23,Poland
+Country,24,Portugal
+Country,25,Romania
+Country,26,Slovakia
+Country,27,Slovenia
+Country,28,Spain
+Country,29,Sweden
+Country,30,United Kingdom
+Country,31,Brazil
+Country,32,Chile
+Country,33,China
+Country,34,Croatia
+Country,35,Hong Kong
+Country,36,India
+Country,37,Japan
+Country,38,Mexico
+Country,39,Peru
+Country,40,Russian Federation
+Country,41,Switzerland
+Country,42,Turkey
+Country,43,United States
+Country,44,International organisations
+Country,50,Afghanistan
+Country,51,Albania
+Country,52,Algeria
+Country,53,American Samoa
+Country,54,Andorra
+Country,55,Angola
+Country,56,Anguilla
+Country,57,Antigua and Barbuda
+Country,58,Argentina
+Country,59,Armenia
+Country,60,Aruba
+Country,61,Australia
+Country,62,Azerbaijan
+Country,63,Bahamas
+Country,64,Bahrain
+Country,65,Bangladesh
+Country,66,Barbados
+Country,67,Belarus
+Country,68,Belize
+Country,69,Benin
+Country,70,Bermuda
+Country,71,Bhutan
+Country,72,"BOLIVIA, PLURINATIONAL STATE OF"
+Country,73,"BONAIRE, SINT EUSTATIUS AND SABA"
+Country,74,BOSNIA AND HERZEGOVINA
+Country,75,Botswana
+Country,76,British Indian Ocean Territory
+Country,77,Brunei Darussalam
+Country,78,Burkina Faso
+Country,79,Burundi
+Country,80,Cambodia
+Country,81,Cameroon
+Country,82,Canada
+Country,83,Cape Verde
+Country,84,Cayman Islands
+Country,85,Central African Republic
+Country,86,Chad
+Country,87,Channel Islands
+Country,88,Colombia
+Country,89,Comoros
+Country,90,"CONGO, THE DEMOCRATIC REPUBLIC OF THE"
+Country,91,CONGO
+Country,92,Cook Islands
+Country,93,Costa Rica
+Country,94,CÔTE D'IVOIRE
+Country,95,Cuba
+Country,96,CURAÇAO
+Country,97,Djibouti
+Country,98,Dominica
+Country,99,Dominican Republic
+Country,100,Ecuador
+Country,101,Egypt
+Country,102,El Salvador
+Country,103,Equatorial Guinea
+Country,104,Eritrea
+Country,105,Ethiopia
+Country,106,Faroe Islands
+Country,107,Falkland Islands (MALVINAS)
+Country,108,Fiji
+Country,109,French Guiana
+Country,110,French Polynesia
+Country,111,NORTH MACEDONIA
+Country,112,Gabon
+Country,113,Gambia
+Country,114,Georgia
+Country,115,Ghana
+Country,116,Gibraltar
+Country,117,Greenland
+Country,118,Grenada
+Country,119,Guadeloupe
+Country,120,Guam
+Country,121,Guatemala
+Country,122,Guinea
+Country,123,Guinea-Bissau
+Country,124,Guyana
+Country,125,Haiti
+Country,126,Holy See (Vatican City State)
+Country,127,Honduras
+Country,128,Indonesia
+Country,129,"IRAN, ISLAMIC REPUBLIC OF"
+Country,130,Iraq
+Country,131,Isle of Man
+Country,132,Israel
+Country,133,Jamaica
+Country,134,Jordan
+Country,135,Kazakhstan
+Country,136,Kenya
+Country,137,Kiribati
+Country,138,"KOREA, DEMOCRATIC PEOPLE'S REPUBLIC OF"
+Country,139,"KOREA, REPUBLIC OF"
+Country,140,Kosovo
+Country,141,Kuwait
+Country,142,Kyrgyzstan
+Country,143,LAO PEOPLE'S DEMOCRATIC REPUBLIC
+Country,144,Lebanon
+Country,145,Lesotho
+Country,146,Liberia
+Country,147,Libya
+Country,148,Macao
+Country,149,Madagascar
+Country,150,Malawi
+Country,151,Malaysia
+Country,152,Maldives
+Country,153,Mali
+Country,154,Marshall Islands
+Country,155,Martinique
+Country,156,Mauritania
+Country,157,Mauritius
+Country,158,Mayotte
+Country,159,"MICRONESIA, FEDERATED STATES OF"
+Country,160,"MOLDOVA, REPUBLIC OF"
+Country,161,Monaco
+Country,162,Mongolia
+Country,163,Montenegro
+Country,164,Montserrat
+Country,165,Morocco
+Country,166,Mozambique
+Country,167,Myanmar
+Country,168,Namibia
+Country,169,Nauru
+Country,170,Nepal
+Country,171,New Caledonia
+Country,172,New Zealand
+Country,173,Nicaragua
+Country,174,Niger
+Country,175,Nigeria
+Country,176,Niue
+Country,177,Northern Mariana Islands
+Country,178,Oman
+Country,179,Pakistan
+Country,180,Palau
+Country,181,Panama
+Country,182,Papua New Guinea
+Country,183,Paraguay
+Country,184,Philippines
+Country,185,Pitcairn
+Country,186,Puerto Rico
+Country,187,Qatar
+Country,188,RÉUNION
+Country,189,Rwanda
+Country,190,"SAINT HELENA, ASCENSION AND TRISTAN DA CUNHA"
+Country,191,Saint Kitts and Nevis
+Country,192,Saint Lucia
+Country,193,SAINT MARTIN (FRENCH PART)
+Country,194,Saint Vincent and the Grenadines
+Country,195,SAINT PIERRE AND MIQUELON
+Country,196,Samoa
+Country,197,San Marino
+Country,198,Sao Tome and Principe
+Country,199,Saudi Arabia
+Country,200,Senegal
+Country,201,Serbia
+Country,202,Seychelles
+Country,203,Sierra Leone
+Country,204,Singapore
+Country,205,SINT MAARTEN (DUTCH PART)
+Country,206,Solomon Islands
+Country,207,Somalia
+Country,208,South Africa
+Country,209,South Sudan
+Country,210,Sri Lanka
+Country,211,Sudan
+Country,212,Suriname
+Country,213,SVALBARD AND JAN MAYEN
+Country,214,Swaziland
+Country,215,SYRIAN ARAB REPUBLIC
+Country,216,"TAIWAN, PROVINCE OF CHINA"
+Country,217,Tajikistan
+Country,218,"TANZANIA, UNITED REPUBLIC OF"
+Country,219,Thailand
+Country,220,Timor-Leste
+Country,221,Togo
+Country,222,Tokelau
+Country,223,Tonga
+Country,224,Trinidad and Tobago
+Country,225,Tunisia
+Country,226,Turkmenistan
+Country,227,Turks and Caicos Islands
+Country,228,Tuvalu
+Country,229,Uganda
+Country,230,Ukraine
+Country,231,United Arab Emirates
+Country,232,United States Minor Outlying Islands
+Country,233,Uruguay
+Country,234,Uzbekistan
+Country,235,Vanuatu
+Country,236,"VENEZUELA, BOLIVARIAN REPUBLIC OF"
+Country,237,VIET NAM
+Country,238,WALLIS AND FUTUNA
+Country,239,West Bank and Gaza
+Country,240,Western Sahara
+Country,241,Yemen
+Country,242,Zambia
+Country,243,Zimbabwe
+Country,244,Other
+Country,245,Other Central and eastern Europe countries non EEA
+Country,246,Middle East
+Country,247,Latin America and the Caribbean
+Country,248,Africa
+Country,249,Other advanced economies non EEA
+Country,250,NORFOLK ISLAND
+Country,251,"PALESTINIAN TERRITORY, OCCUPIED"
+Country,252,SAINT BARTHÉLEMY
+Country,253,SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS
+Country,254,"VIRGIN ISLANDS, BRITISH"
+Country,255,"VIRGIN ISLANDS, U.S."
+Country,256,ÅLAND ISLANDS
+Country,257,ANTARCTICA
+Country,258,BOUVET ISLAND
+Country,259,CHRISTMAS ISLAND
+Country,260,COCOS (KEELING) ISLANDS
+Country,261,FRENCH SOUTHERN TERRITORIES
+Country,262,GUERNSEY
+Country,263,HEARD ISLAND AND MCDONALD ISLANDS
+Country,264,JERSEY
+Country,701,Banque Centrale des États de l’Afrique de l’Ouest (BCEAO)
+Country,702,CASDB (Central African States’ Development Bank)
+Country,703,African Development Fund
+Country,704,Asian Development Fund
+Country,705,Fonds spécial unifié de développement
+Country,706,CABEI (Central American Bank for Economic Integration)
+Country,707,ADC (Andean Development Corporation)
+Country,708,Other International Organisations (financial institutions)
+Country,709,Banque des États de l’Afrique centrale (BEAC)
+Country,710,Communauté Économique et Monétaire de l’Afrique Centrale (CEMAC)
+Country,711,Eastern Caribbean Currency Union (ECCU)
+Country,712,Other International Financial Organisations n.i.e.
+Country,713,Other International Organisations (non-financial institutions)
+Country,714,NATO (North Atlantic Treaty Organisation)
+Country,715,Council of Europe
+Country,716,ICRC (International Committee of the Red Cross)
+Country,717,ESA (European Space Agency)
+Country,718,EPO (European Patent Office)
+Country,719,EUROCONTROL (European Organisation for the Safety of Air Navigation)
+Country,720,EUTELSAT (European Telecommunications Satellite Organisation)
+Country,721,West African Economic and Monetary Union (WAEMU)
+Country,722,INTELSAT (International Telecommunications Satellite Organisation)
+Country,723,EBU/UER (European Broadcasting Union/Union européenne de radio-télévision)
+Country,724,EUMETSAT (European Organisation for the Exploitation of Meteorological Satellites)
+Country,725,ESO (European Southern Observatory)
+Country,726,ECMWF (European Centre for Medium-Range Weather Forecasts)
+Country,727,EMBL (European Molecular Biology Laboratory)
+Country,728,CERN (European Organisation for Nuclear Research)
+Country,729,IOM (International Organisation for Migration)
+Country,730,Islamic Development Bank (IDB)
+Country,731,Eurasian Development Bank (EDB)
+Country,732,Paris Club Creditor Institutions
+Country,733,Council of Europe Development Bank (CEB)
+Country,734,Other International Non-Financial Organisations n.i.e.
+Country,735,International Organisations excluding European Union Institutions
+Country,736,International Union of Credit and Investment Insurers
+Country,737,Multilateral Lending Agencies
+Country,738,International organisations (as pseudo geographic area)
+Country,739,United Nations organisations
+Country,740,IMF (International Monetary Fund)
+Country,741,WTO (World Trade Organisation)
+Country,742,IBRD (International Bank for Reconstruction and Development)
+Country,743,IDA (International Development Association)
+Country,744,"Other UN Organisations (includes 1H, 1J-1T)"
+Country,745,"UNESCO (United Nations Educational, Scientific and Cultural Organisation)"
+Country,746,FAO (Food and Agriculture Organisation)
+Country,747,WHO (World Health Organisation)
+Country,748,IFAD (International Fund for Agricultural Development)
+Country,749,IFC (International Finance Corporation)
+Country,750,MIGA (Multilateral Investment Guarantee Agency)
+Country,751,UNICEF (United Nations Children’s Fund)
+Country,752,UNHCR (United Nations High Commissioner for Refugees)
+Country,753,UNRWA (United Nations Relief and Works Agency for Palestine)
+Country,754,IAEA (International Atomic Energy Agency)
+Country,755,ILO (International Labour Organisation)
+Country,756,ITU (International Telecommunication Union)
+Country,757,Rest of UN Organisations n.i.e.
+Country,758,"European Union Institutions, Organs and Organisms (excluding ECB)"
+Country,759,EMS (European Monetary System)
+Country,760,EIB (European Investment Bank)
+Country,761,EC (European Commission)
+Country,762,EDF (European Development Fund)
+Country,763,European Central Bank
+Country,764,EIF (European Investment Fund)
+Country,765,ECSC (European Coal and Steel Community)
+Country,766,Neighbourhood Investment Facility
+Country,767,FEMIP (Facility for Euro-Mediterranean Investment and Partnership)
+Country,768,"Other EU Institutions, Organs and Organisms covered by the General budget"
+Country,769,European Parliament
+Country,770,Council of the European Union
+Country,771,Court of Justice
+Country,772,Court of Auditors
+Country,773,European Council
+Country,774,Economic and Social Committee
+Country,775,Committee of the Regions
+Country,776,EU-Africa Infrastructure Trust Fund
+Country,777,European Stability Mechanism (ESM)
+Country,778,Joint Committee of the European Supervisory Authorities (ESAs)
+Country,779,All the European Union Institutions financed via the EU Budget
+Country,780,All the European Union Institutions not financed via the EU Budget
+Country,781,All the European Union Institutions
+Country,782,"Other small European Union Institutions (Ombudsman, Data Protection Supervisor etc.)"
+Country,783,OECD (Organisation for Economic Co-operation and Development)
+Country,784,BIS (Bank for International Settlements)
+Country,785,IADB (Inter-American Development Bank)
+Country,786,AfDB (African Development Bank)
+Country,787,AsDB (Asian Development Bank)
+Country,788,EBRD (European Bank for Reconstruction and Development)
+Country,789,IIC (Inter-American Investment Corporation)
+Country,790,NIB (Nordic Investment Bank)
+Country,791,Eastern Caribbean Central Bank (ECCB)
+Country,792,IBEC (International Bank for Economic Co-operation)
+Country,793,IIB (International Investment Bank)
+Country,794,CDB (Caribbean Development Bank)
+Country,795,AMF (Arab Monetary Fund)
+Country,796,BADEA (Banque arabe pour le développement économique en Afrique)
+Country,901,Countries not relevant for MKR purposes
+Country,902,Not applicable/All geographical areas
+Country,903,Other Countries
+Exposure,0,Total / No breakdown
+Exposure,101,Central banks
+Exposure,102,General governments
+Exposure,103,Central governments or central banks
+Exposure,104,Regional governments or local authorities
+Exposure,105,Public sector entities
+Exposure,106,Multilateral Development Banks
+Exposure,107,International Organisations
+Exposure,201,Credit institutions
+Exposure,202,Financial corporations other than credit institutions
+Exposure,203,Institutions
+Exposure,204,Institutions without a short-term credit assessment
+Exposure,301,Non-financial corporations
+Exposure,311,Non-financial corporations - Small and Medium-sized Enterprises
+Exposure,312,Non-financial corporations - Collateralised by commercial immovable property
+Exposure,302,Corporates - SME
+Exposure,308,Corporates - Real estate. Commercial
+Exposure,303,Corporates
+Exposure,304,Corporates - Specialised Lending
+Exposure,305,Corporates other than specialised lending
+Exposure,306,Corporates without a short-term credit assessment
+Exposure,307,Institutions and corporates with a short-term credit assessment
+Exposure,401,Households
+Exposure,431,Households of which: Collateralised by residential immovable property
+Exposure,432,Households of which: Credit for consumption
+Exposure,402,Real estate. Residential
+Exposure,403,Credit for consumption
+Exposure,404,Retail
+Exposure,405,Retail - SME
+Exposure,406,Retail – Secured by real estate property
+Exposure,407,Retail – Secured by real estate property - SME
+Exposure,408,Retail – Secured by real estate property - NON SME
+Exposure,409,Retail – Qualifying Revolving
+Exposure,410,Retail – Other Retail
+Exposure,411,Retail – Other Retail - SME
+Exposure,412,Retail – Other Retail - NON SME
+Exposure,501,Secured by mortgages on immovable property and ADC exposure
+Exposure,502,Secured by mortgages on immovable property and ADC exposure - SME
+Exposure,601,Exposures in default
+Exposure,602,Items associated with particularly high risk
+Exposure,603,Covered bonds
+Exposure,604,Claims on institutions and corporate with a short-term credit assessment
+Exposure,605,Claims in the form of CIU
+Exposure,606,Equity exposures
+Exposure,607,Other items
+Exposure,608,Securitisation
+Exposure,700,Secured
+Exposure,710,Of which secured with immovable property
+Exposure,711,Of which instruments with LTV higher than 60% and lower or equal to 80%
+Exposure,712,Of which instruments with LTV higher than 80% and lower or equal to 100%
+Exposure,713,Of which instruments with LTV higher than 100%
+Exposure,800,Subordinated debt exposures
+Perf_status,0,No breakdown by Perf_status
+Perf_status,1,Performing
+Perf_status,11,Performing - of which exposures with forbearance measures
+Perf_status,12,Performing Of which: Instruments with significant increase in credit risk since initial recognition but not credit-impaired (Stage 2)
+Perf_status,2,Non Performing
+Perf_status,21,Non Performing Of which: exposures with forbearance measures
+Perf_status,22,Non Performing Of which: Unlikely to pay that are not past-due or past-due <= 90 days
+Perf_status,222,Non Performing Of which: Stage 2
+Perf_status,23,NON performing - of which Stage 3
+Perf_status,3,Performing but past due >30 days and <=90 days
+Perf_status,4,Non Performing and Defaulted
+Perf_status,5,Loans and advances subject to impairment
+NACE_codes,0,No breakdown by NACE_codes
+NACE_codes,1,"A Agriculture, forestry and fishing"
+NACE_codes,2,B Mining and quarrying
+NACE_codes,3,C Manufacturing
+NACE_codes,4,"D Electricity, gas, steam and air conditioning supply"
+NACE_codes,5,E Water supply
+NACE_codes,6,F Construction
+NACE_codes,7,G Wholesale and retail trade
+NACE_codes,8,H Transport and storage
+NACE_codes,9,I Accommodation and food service activities
+NACE_codes,10,J Information and communication
+NACE_codes,11,K Financial and insurance activities
+NACE_codes,12,L Real estate activities
+NACE_codes,13,"M Professional, scientific and technical activities"
+NACE_codes,14,N Administrative and support service activities
+NACE_codes,15,"O Public administration and defence, compulsory social security"
+NACE_codes,16,P Education
+NACE_codes,17,Q Human health services and social work activities
+NACE_codes,18,"R Arts, entertainment and recreation"
+NACE_codes,19,S Other services
+ASSETS_Stages,0,No breakdown by ASSETS_Stages
+ASSETS_Stages,1,Stage 1: Assets without significant increase in credit risk since initial recognition
+ASSETS_Stages,2,Stage 2: Assets with significant increase in credit risk since initial recognition but not credit-impaired
+ASSETS_Stages,3,Stage 3: Credit-impaired assets
+Portfolio,0,Total / No breakdown by portfolio
+Portfolio,1,SA
+Portfolio,2,IRB
+Portfolio,3,F-IRB
+Portfolio,4,A-IRB
+Portfolio,5,IM
+Portfolio,6,Fixed rate portfolio
+Portfolio,7,Floating rate portfolio

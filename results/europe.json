@@ -1,0 +1,38 @@
+[
+  {
+    "period": 202409,
+    "gross_loans": 20110467.457746856,
+    "npl_ratio": 0.0188465008,
+    "coverage_ratio": 0.4167344436,
+    "stage_2_share_amortised": 0.0957708224,
+    "cet1_ratio": 0.1604175112,
+    "banks_with_capital": 117
+  },
+  {
+    "period": 202412,
+    "gross_loans": 19930966.292151004,
+    "npl_ratio": 0.0188244465,
+    "coverage_ratio": 0.4119226131,
+    "stage_2_share_amortised": 0.0970469041,
+    "cet1_ratio": 0.1623309751,
+    "banks_with_capital": 120
+  },
+  {
+    "period": 202503,
+    "gross_loans": 20414873.47698421,
+    "npl_ratio": 0.0183913051,
+    "coverage_ratio": 0.4147972008,
+    "stage_2_share_amortised": 0.095486224,
+    "cet1_ratio": 0.1623382122,
+    "banks_with_capital": 112
+  },
+  {
+    "period": 202506,
+    "gross_loans": 20278571.65997971,
+    "npl_ratio": 0.0183731036,
+    "coverage_ratio": 0.4166538825,
+    "stage_2_share_amortised": 0.0940204339,
+    "cet1_ratio": 0.1633099063,
+    "banks_with_capital": 120
+  }
+]

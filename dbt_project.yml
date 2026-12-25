@@ -1,0 +1,23 @@
+name: eu_bank_health
+version: "1.0.0"
+profile: eu_bank_health
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+vars:
+  data_dir: data
+  first_period: 202409
+  last_period: 202506
+  # A country and portfolio is only shown when at least this many banks and this many billions of loans stand behind it.
+  min_banks: 3
+  min_loans_bn: 5
+  # A change below this many percentage points counts as "no change".
+  min_change_points: 0.1
+
+models:
+  eu_bank_health:
+    +materialized: table
+    +static_analysis: "off"
+    staging:
+      +materialized: view

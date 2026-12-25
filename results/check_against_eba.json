@@ -1,0 +1,170 @@
+[
+  {
+    "metric": "cet1_ratio",
+    "portfolio": "All loans",
+    "period": 202409,
+    "published_percent": 16.0,
+    "our_percent": 16.0417511165
+  },
+  {
+    "metric": "cet1_ratio",
+    "portfolio": "All loans",
+    "period": 202412,
+    "published_percent": 16.2,
+    "our_percent": 16.233097513
+  },
+  {
+    "metric": "cet1_ratio",
+    "portfolio": "All loans",
+    "period": 202503,
+    "published_percent": 16.2,
+    "our_percent": 16.2338212224
+  },
+  {
+    "metric": "cet1_ratio",
+    "portfolio": "All loans",
+    "period": 202506,
+    "published_percent": 16.3,
+    "our_percent": 16.3309906318
+  },
+  {
+    "metric": "coverage_ratio",
+    "portfolio": "All loans",
+    "period": 202409,
+    "published_percent": 41.7,
+    "our_percent": 41.6734443621
+  },
+  {
+    "metric": "coverage_ratio",
+    "portfolio": "All loans",
+    "period": 202412,
+    "published_percent": 41.2,
+    "our_percent": 41.1922613135
+  },
+  {
+    "metric": "coverage_ratio",
+    "portfolio": "All loans",
+    "period": 202503,
+    "published_percent": 41.5,
+    "our_percent": 41.4797200775
+  },
+  {
+    "metric": "coverage_ratio",
+    "portfolio": "All loans",
+    "period": 202506,
+    "published_percent": 41.7,
+    "our_percent": 41.6653882534
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "All loans",
+    "period": 202409,
+    "published_percent": 1.9,
+    "our_percent": 1.8846500768
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "All loans",
+    "period": 202412,
+    "published_percent": 1.9,
+    "our_percent": 1.8824446549
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "All loans",
+    "period": 202503,
+    "published_percent": 1.8,
+    "our_percent": 1.8391305139
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "All loans",
+    "period": 202506,
+    "published_percent": 1.8,
+    "our_percent": 1.8373103634
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Commercial property",
+    "period": 202503,
+    "published_percent": 4.2,
+    "our_percent": 4.0448842764
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Commercial property",
+    "period": 202506,
+    "published_percent": 4.3,
+    "our_percent": 4.1157364438
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Companies",
+    "period": 202503,
+    "published_percent": 3.4,
+    "our_percent": 3.2977741584
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Companies",
+    "period": 202506,
+    "published_percent": 3.4,
+    "our_percent": 3.2993447883
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Households",
+    "period": 202503,
+    "published_percent": 2.1,
+    "our_percent": 2.0924246722
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Households",
+    "period": 202506,
+    "published_percent": 2.1,
+    "our_percent": 2.0438127656
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Residential mortgages",
+    "period": 202503,
+    "published_percent": 1.4,
+    "our_percent": 1.4021322558
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Residential mortgages",
+    "period": 202506,
+    "published_percent": 1.4,
+    "our_percent": 1.3458966701
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Small and medium companies",
+    "period": 202503,
+    "published_percent": 4.5,
+    "our_percent": 4.4072274402
+  },
+  {
+    "metric": "npl_ratio",
+    "portfolio": "Small and medium companies",
+    "period": 202506,
+    "published_percent": 4.6,
+    "our_percent": 4.4591612015
+  },
+  {
+    "metric": "stage_2_share_amortised",
+    "portfolio": "All loans",
+    "period": 202503,
+    "published_percent": 9.5,
+    "our_percent": 9.5486224028
+  },
+  {
+    "metric": "stage_2_share_amortised",
+    "portfolio": "All loans",
+    "period": 202506,
+    "published_percent": 9.4,
+    "our_percent": 9.4020433914
+  }
+]
